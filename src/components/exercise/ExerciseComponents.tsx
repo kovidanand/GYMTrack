@@ -113,28 +113,23 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
       prevSrcRef.current = videoUrl
       setVideoLoaded(false)
       setVideoError(false)
+      setIsPlaying(false)
+      video.pause()
       video.src = videoUrl
       video.preload = 'metadata'
       video.muted = true
       video.defaultMuted = true
       video.playsInline = true
-      if (isVisible || isHovered || variant === 'detail') {
-        const p = video.play()
-        if (p !== undefined) {
-          p.catch(() => {
-            // Autoplay rejection or interrupted
-          })
-        }
-      }
+      video.load()
     }
-  }, [videoUrl, hasEnteredViewport, isVisible, isHovered, variant])
+  }, [videoUrl, hasEnteredViewport])
 
   // Manage inline playback: start when visible in viewport (cards/detail) or hovered
   const shouldPlay = (variant === 'detail') || (variant === 'card' && isVisible) || isHovered
 
   useEffect(() => {
     const video = videoRef.current
-    if (!video || !hasEnteredViewport || videoError) return
+    if (!video || !videoUrl || !hasEnteredViewport || videoError) return
 
     if (shouldPlay) {
       video.muted = true
@@ -145,7 +140,7 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
         playPromise.then(() => {
           setIsPlaying(true)
         }).catch(() => {
-          // Handled gracefully: keep poster visible if browser autoplay blocks
+          // Handled gracefully: keep poster visible if browser autoplay blocks or source changed
           setIsPlaying(false)
         })
       }
@@ -153,7 +148,7 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
       video.pause()
       setIsPlaying(false)
     }
-  }, [shouldPlay, hasEnteredViewport, videoError])
+  }, [shouldPlay, videoUrl, hasEnteredViewport, videoError])
 
   // Resource cleanup on unmount
   useEffect(() => {
@@ -199,8 +194,8 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
         />
       )}
 
-      {/* Inline Demonstration Video */}
-      {videoUrl && !videoError && (
+      {/* Inline Demonstration Video (kept mounted so source switches always attach cleanly) */}
+      {videoUrl && (
         <video
           ref={videoRef}
           muted
@@ -209,24 +204,29 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
           preload={hasEnteredViewport ? 'metadata' : 'none'}
           onLoadedData={() => {
             setVideoLoaded(true)
-            if (shouldPlay) setIsPlaying(true)
           }}
           onCanPlay={() => {
             setVideoLoaded(true)
-            if (shouldPlay) setIsPlaying(true)
+            if (shouldPlay && videoRef.current?.paused && !videoError) {
+              videoRef.current.play().catch(() => {})
+            }
           }}
           onPlaying={() => {
             setIsPlaying(true)
             setVideoLoaded(true)
           }}
-          onError={() => {
+          onError={(e) => {
+            const el = e.currentTarget
+            if (!el.getAttribute('src') || el.error?.code === MediaError.MEDIA_ERR_ABORTED) {
+              return
+            }
             setVideoError(true)
             setIsPlaying(false)
           }}
           onPause={() => setIsPlaying(false)}
           className={cn(
             'absolute inset-0 w-full h-full object-cover transition-opacity duration-300',
-            videoLoaded && isPlaying ? 'opacity-100' : 'opacity-0',
+            videoError ? 'hidden' : (videoLoaded && isPlaying ? 'opacity-100' : 'opacity-0'),
             'group-hover:scale-105'
           )}
           aria-label={`${exercise.name} exercise demonstration`}

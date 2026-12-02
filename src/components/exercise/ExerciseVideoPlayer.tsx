@@ -43,6 +43,7 @@ export function ExerciseVideoPlayer({
   const [isBuffering, setIsBuffering] = useState(false)
   const videoRef = useRef<HTMLVideoElement>(null)
   const prevSrcRef = useRef<string | undefined>(undefined)
+  const retryingRef = useRef(false)
 
   // Check for prefers-reduced-motion
   useEffect(() => {
@@ -61,15 +62,20 @@ export function ExerciseVideoPlayer({
 
     if (prevSrcRef.current !== currentVideoUrl) {
       prevSrcRef.current = currentVideoUrl
+      retryingRef.current = false
       setHasError(false)
-      // Switch source directly without blanking the element
+      setIsLoaded(false)
+      setIsBuffering(true)
+      video.pause()
       video.src = currentVideoUrl
       video.preload = 'metadata'
+      video.load()
       if (autoPlay && !prefersReducedMotion) {
         const p = video.play()
         if (p !== undefined) {
           p.catch(() => {
             // Autoplay policy or user interaction needed
+            setIsPlaying(false)
           })
         }
       }
@@ -108,15 +114,18 @@ export function ExerciseVideoPlayer({
 
   const handleRetryPlayback = useCallback(() => {
     const video = videoRef.current
-    if (!video || !currentVideoUrl) return
+    if (!video || !currentVideoUrl || retryingRef.current) return
+    retryingRef.current = true
     setHasError(false)
     setIsBuffering(true)
     video.src = currentVideoUrl
     video.load()
     video.play().then(() => {
+      retryingRef.current = false
       setIsBuffering(false)
       setIsPlaying(true)
     }).catch(() => {
+      retryingRef.current = false
       setIsBuffering(false)
     })
   }, [currentVideoUrl])
@@ -188,21 +197,30 @@ export function ExerciseVideoPlayer({
         playsInline
         preload="metadata"
         onLoadedData={() => {
+          retryingRef.current = false
           setIsLoaded(true)
           setIsBuffering(false)
         }}
         onCanPlay={() => {
+          retryingRef.current = false
           setIsBuffering(false)
         }}
         onWaiting={() => {
           // Allow natural recovery without resetting currentTime or calling load()
-          setIsBuffering(true)
+          if (!hasError) setIsBuffering(true)
         }}
         onPlaying={() => {
+          retryingRef.current = false
           setIsBuffering(false)
           setIsPlaying(true)
         }}
-        onError={() => {
+        onError={(e) => {
+          retryingRef.current = false
+          const el = e.currentTarget
+          // Ignore abort errors caused by rapid source switching or unmount cleanup
+          if (!el.getAttribute('src') || el.error?.code === MediaError.MEDIA_ERR_ABORTED) {
+            return
+          }
           setHasError(true)
           setIsBuffering(false)
         }}

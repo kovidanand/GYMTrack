@@ -31,10 +31,12 @@ export interface ExerciseDbRecord {
   videos?: {
     male?: string
     female?: string
+    neutral?: string
   }
   thumbnails?: {
     male?: string
     female?: string
+    neutral?: string
   }
 }
 
@@ -61,8 +63,8 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   // Full library coverage
   'incline-bench-press': 'Barbell Incline Bench Press',
   'decline-bench-press': 'Barbell Decline Bench Press',
-  'dumbbell-press': 'Dumbbell Incline Bench Press',
-  'dumbbell-bench-press': 'Dumbbell Incline Bench Press',
+  'dumbbell-press': 'Dumbbell Bench Press',
+  'dumbbell-bench-press': 'Dumbbell Bench Press',
   'incline-dumbbell-press': 'Dumbbell Incline Bench Press',
   'push-up': 'Push-Up',
   'chest-fly': 'Dumbbell Fly',
@@ -234,11 +236,13 @@ export function resolveExerciseMedia(queryOrExercise: string | Exercise | null |
 
   const maleVideo = record.videos?.male || undefined
   const femaleVideo = record.videos?.female || undefined
-  const defaultVideo = maleVideo || femaleVideo || undefined
+  const neutralVideo = record.videos?.neutral || undefined
+  const defaultVideo = maleVideo || femaleVideo || neutralVideo || undefined
 
   const malePoster = record.thumbnails?.male || undefined
   const femalePoster = record.thumbnails?.female || undefined
-  const defaultPoster = malePoster || femalePoster || undefined
+  const neutralPoster = record.thumbnails?.neutral || undefined
+  const defaultPoster = malePoster || femalePoster || neutralPoster || undefined
 
   const media: ExerciseMedia = {
     exerciseId: record.id,
@@ -247,8 +251,8 @@ export function resolveExerciseMedia(queryOrExercise: string | Exercise | null |
     femaleVideoUrl: femaleVideo,
     thumbnailUrl: defaultPoster,
     posterUrl: defaultPoster,
-    source: 'Free Exercise DB with Videos',
-    sourceLicense: 'MIT'
+    source: neutralVideo ? 'Workout Free Videos (CC0)' : 'Free Exercise DB',
+    sourceLicense: neutralVideo ? 'CC0-1.0' : 'MIT'
   }
 
   mediaCache.set(key, media)
