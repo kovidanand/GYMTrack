@@ -131,7 +131,16 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'cable-face-pull': 'Cable Rear Delt Row (with rope)',
   'hack-squat': 'Sled Hack Squat',
   'incline-dumbbell-fly': 'Dumbbell Fly',
-  'pallof-press': 'Cable Kneeling Crunch'
+  'pallof-press': 'Cable Kneeling Crunch',
+
+  // Newly added CC0 video-backed library slugs
+  'barbell-upright-row': 'Barbell Wide-Grip Upright Row',
+  'cable-hip-abduction': 'Lever Seated Hip Abduction',
+  'hip-adduction-machine': 'Lever Seated Hip Adduction',
+  'tall-kneeling-cable-chop': 'Cable Twist (up-down)',
+  'split-stance-cable-lift': 'Cable Standing Lift',
+  'weighted-crunch': 'Weighted Leg Extension Crunch',
+  'weighted-tricep-dips': 'Triceps Dips',
 }
 
 // In-memory cache for resolved media

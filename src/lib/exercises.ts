@@ -1,5 +1,6 @@
 import { supabase } from '@/lib/supabase'
 import { DEFAULT_EXERCISES } from '@/data/exercisesData'
+import { resolveExerciseMedia } from '@/lib/exerciseMedia'
 import type { Exercise, MuscleGroup, EquipmentType, DifficultyLevel, ExerciseCategory, UserFavoriteExercise } from '@/types'
 
 export interface ExerciseFilterOptions {
@@ -93,7 +94,23 @@ export async function getExercises(options: ExerciseFilterOptions = {}): Promise
       return { data: fallbackData, error: null }
     }
 
-    return { data: data as Exercise[], error: null }
+    // Keep only video-backed Supabase rows and supplement any new video-backed exercises not yet migrated remotely
+    const liveWithVideo = (data as Exercise[]).filter(ex => Boolean(ex.video_url || resolveExerciseMedia(ex)?.videoUrl))
+    if (options.favoritesOnly) {
+      return { data: liveWithVideo, error: null }
+    }
+
+    const liveSlugs = new Set(liveWithVideo.map(ex => ex.slug))
+    const staticMatches = filterStaticExercises({ ...options, limit: undefined }).filter(ex => !liveSlugs.has(ex.slug))
+    const merged = [...liveWithVideo, ...staticMatches]
+
+    if (options.sortBy === 'name_asc' || !options.sortBy || options.sortBy === 'recommended') {
+      merged.sort((a, b) => a.name.localeCompare(b.name))
+    } else if (options.sortBy === 'name_desc') {
+      merged.sort((a, b) => b.name.localeCompare(a.name))
+    }
+
+    return { data: options.limit ? merged.slice(0, options.limit) : merged, error: null }
   } catch (err) {
     console.error('[GYMTrack] getExercises unexpected error, using fallback catalog:', err)
     return { data: filterStaticExercises(options), error: null }

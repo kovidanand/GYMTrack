@@ -15236,5 +15236,665 @@
     "thumbnails": {
       "male": "/images/exercises/plate-pinch-carry.jpg"
     }
+  },
+  {
+    "id": "wkv-alternating-lateral-lunge-with-overhead-reach",
+    "name": "Lateral Lunge with Reach",
+    "aliases": [
+      "Alternating Lateral Lunge With Overhead Reach"
+    ],
+    "bodyPart": "legs",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "glutes",
+      "quads"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Lateral Lunge with Reach targeting adductors.",
+    "instructions": "Step wide and sit into one hip Reach both arms overhead Alternate sides with control",
+    "steps": [
+      "Step wide and sit into one hip",
+      "Reach both arms overhead",
+      "Alternate sides with control"
+    ],
+    "formCues": [
+      "Step wide and sit into one hip",
+      "Reach both arms overhead",
+      "Alternate sides with control"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/alternating-lateral-lunge-with-overhead-reach.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/alternating-lateral-lunge-with-overhead-reach.jpg"
+    }
+  },
+  {
+    "id": "wkv-cradle-walk",
+    "name": "Cradle Walk",
+    "aliases": [
+      "Cradle Walk"
+    ],
+    "bodyPart": "legs",
+    "target": "hipFlexors",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Cradle Walk targeting hipFlexors.",
+    "instructions": "Lift one shin and hug it toward the chest Rise onto the standing toes Step forward and switch sides",
+    "steps": [
+      "Lift one shin and hug it toward the chest",
+      "Rise onto the standing toes",
+      "Step forward and switch sides"
+    ],
+    "formCues": [
+      "Lift one shin and hug it toward the chest",
+      "Rise onto the standing toes",
+      "Step forward and switch sides"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/cradle-walk.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/cradle-walk.jpg"
+    }
+  },
+  {
+    "id": "wkv-deep-squat-prying",
+    "name": "Deep Squat Pry",
+    "aliases": [
+      "Deep Squat Prying"
+    ],
+    "bodyPart": "legs",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "hipFlexors"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Deep Squat Pry targeting adductors.",
+    "instructions": "Sink into a deep squat, heels down Use the elbows to press the knees out Shift side to side slowly",
+    "steps": [
+      "Sink into a deep squat, heels down",
+      "Use the elbows to press the knees out",
+      "Shift side to side slowly"
+    ],
+    "formCues": [
+      "Sink into a deep squat, heels down",
+      "Use the elbows to press the knees out",
+      "Shift side to side slowly"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/deep-squat-prying.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/deep-squat-prying.jpg"
+    }
+  },
+  {
+    "id": "wkv-exercise-ball-dumbbell-bench-press",
+    "name": "Stability Ball Dumbbell Press",
+    "aliases": [
+      "Exercise Ball Dumbbell Bench Press"
+    ],
+    "bodyPart": "chest",
+    "target": "chest",
+    "secondaryMuscles": [
+      "abs",
+      "triceps"
+    ],
+    "equipment": "dumbbell",
+    "muscleGroup": "chest",
+    "difficulty": "intermediate",
+    "compound": true,
+    "unilateral": false,
+    "shortDescription": "Stability Ball Dumbbell Press targeting chest.",
+    "instructions": "Rest head and upper back on the ball, hips level Squeeze glutes to keep a flat bridge Press dumbbells up over the chest",
+    "steps": [
+      "Rest head and upper back on the ball, hips level",
+      "Squeeze glutes to keep a flat bridge",
+      "Press dumbbells up over the chest"
+    ],
+    "formCues": [
+      "Rest head and upper back on the ball, hips level",
+      "Squeeze glutes to keep a flat bridge",
+      "Press dumbbells up over the chest"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/exercise-ball-dumbbell-bench-press.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/exercise-ball-dumbbell-bench-press.jpg"
+    }
+  },
+  {
+    "id": "wkv-exercise-ball-wall-squat",
+    "name": "Stability Ball Wall Squat",
+    "aliases": [
+      "Exercise Ball Wall Squat"
+    ],
+    "bodyPart": "quads",
+    "target": "quads",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "quads",
+    "difficulty": "beginner",
+    "compound": true,
+    "unilateral": false,
+    "shortDescription": "Stability Ball Wall Squat targeting quads.",
+    "instructions": "Ball between the lower back and the wall Squat down with the ball rolling with you Stand tall and squeeze the glutes",
+    "steps": [
+      "Ball between the lower back and the wall",
+      "Squat down with the ball rolling with you",
+      "Stand tall and squeeze the glutes"
+    ],
+    "formCues": [
+      "Ball between the lower back and the wall",
+      "Squat down with the ball rolling with you",
+      "Stand tall and squeeze the glutes"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/exercise-ball-wall-squat.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/exercise-ball-wall-squat.jpg"
+    }
+  },
+  {
+    "id": "wkv-fire-hydrant-circles",
+    "name": "Fire Hydrant Circles",
+    "aliases": [
+      "Fire Hydrant Circles"
+    ],
+    "bodyPart": "legs",
+    "target": "hipFlexors",
+    "secondaryMuscles": [
+      "abductors"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Fire Hydrant Circles targeting hipFlexors.",
+    "instructions": "Hands under shoulders, knees under hips Draw big circles with one knee Keep the torso still",
+    "steps": [
+      "Hands under shoulders, knees under hips",
+      "Draw big circles with one knee",
+      "Keep the torso still"
+    ],
+    "formCues": [
+      "Hands under shoulders, knees under hips",
+      "Draw big circles with one knee",
+      "Keep the torso still"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/fire-hydrant-circles.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/fire-hydrant-circles.jpg"
+    }
+  },
+  {
+    "id": "wkv-good-mornings",
+    "name": "Good Morning",
+    "aliases": [
+      "Good Mornings"
+    ],
+    "bodyPart": "glutes",
+    "target": "glutes",
+    "secondaryMuscles": [
+      "hamstrings",
+      "lowerBack"
+    ],
+    "equipment": "barbell",
+    "muscleGroup": "glutes",
+    "difficulty": "advanced",
+    "compound": true,
+    "unilateral": false,
+    "shortDescription": "Good Morning targeting glutes.",
+    "instructions": "Bar on the upper back, soft knees Push the hips back until the torso nears parallel Stand up by squeezing the glutes",
+    "steps": [
+      "Bar on the upper back, soft knees",
+      "Push the hips back until the torso nears parallel",
+      "Stand up by squeezing the glutes"
+    ],
+    "formCues": [
+      "Bar on the upper back, soft knees",
+      "Push the hips back until the torso nears parallel",
+      "Stand up by squeezing the glutes"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/good-mornings.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/good-mornings.jpg"
+    }
+  },
+  {
+    "id": "wkv-it-band-foam-rolling",
+    "name": "IT Band Foam Rolling",
+    "aliases": [
+      "It Band Foam Rolling"
+    ],
+    "bodyPart": "legs",
+    "target": "itBand",
+    "secondaryMuscles": [
+      "quads"
+    ],
+    "equipment": "none",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "IT Band Foam Rolling targeting itBand.",
+    "instructions": "Lie on your side over the roller Roll from hip to just above the knee Pause on tight spots for a breath",
+    "steps": [
+      "Lie on your side over the roller",
+      "Roll from hip to just above the knee",
+      "Pause on tight spots for a breath"
+    ],
+    "formCues": [
+      "Lie on your side over the roller",
+      "Roll from hip to just above the knee",
+      "Pause on tight spots for a breath"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/it-band-foam-rolling.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/it-band-foam-rolling.jpg"
+    }
+  },
+  {
+    "id": "wkv-kneeling-posterior-hip-capsule-mobilization",
+    "name": "Kneeling Hip Capsule Mobilization",
+    "aliases": [
+      "Kneeling Posterior Hip Capsule Mobilization"
+    ],
+    "bodyPart": "legs",
+    "target": "hipFlexors",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "legs",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Kneeling Hip Capsule Mobilization targeting hipFlexors.",
+    "instructions": "Kneel with one leg crossed behind Shift the hips back and to the side Breathe into the stretch",
+    "steps": [
+      "Kneel with one leg crossed behind",
+      "Shift the hips back and to the side",
+      "Breathe into the stretch"
+    ],
+    "formCues": [
+      "Kneel with one leg crossed behind",
+      "Shift the hips back and to the side",
+      "Breathe into the stretch"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/kneeling-posterior-hip-capsule-mobilization.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/kneeling-posterior-hip-capsule-mobilization.jpg"
+    }
+  },
+  {
+    "id": "wkv-neck-tiger-tail",
+    "name": "Neck Release",
+    "aliases": [
+      "Neck Tiger Tail"
+    ],
+    "bodyPart": "traps",
+    "target": "neck",
+    "secondaryMuscles": [
+      "traps"
+    ],
+    "equipment": "none",
+    "muscleGroup": "traps",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Neck Release targeting neck.",
+    "instructions": "Roll the stick along the side of the neck Use gentle pressure only Turn the head slowly while rolling",
+    "steps": [
+      "Roll the stick along the side of the neck",
+      "Use gentle pressure only",
+      "Turn the head slowly while rolling"
+    ],
+    "formCues": [
+      "Roll the stick along the side of the neck",
+      "Use gentle pressure only",
+      "Turn the head slowly while rolling"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/neck-tiger-tail.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/neck-tiger-tail.jpg"
+    }
+  },
+  {
+    "id": "wkv-nordic-hamstring-curl",
+    "name": "Nordic Hamstring Curl",
+    "aliases": [
+      "Nordic Hamstring Curl"
+    ],
+    "bodyPart": "hamstrings",
+    "target": "hamstrings",
+    "secondaryMuscles": [],
+    "equipment": "bodyweight",
+    "muscleGroup": "hamstrings",
+    "difficulty": "advanced",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Nordic Hamstring Curl targeting hamstrings.",
+    "instructions": "Kneel with ankles anchored Lower the body forward as slowly as possible Catch with the hands, push back up",
+    "steps": [
+      "Kneel with ankles anchored",
+      "Lower the body forward as slowly as possible",
+      "Catch with the hands, push back up"
+    ],
+    "formCues": [
+      "Kneel with ankles anchored",
+      "Lower the body forward as slowly as possible",
+      "Catch with the hands, push back up"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/nordic-hamstring-curl.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/nordic-hamstring-curl.jpg"
+    }
+  },
+  {
+    "id": "wkv-palmar-fascia-lacrosse-ball",
+    "name": "Palm Release",
+    "aliases": [
+      "Palmar Fascia Lacrosse Ball"
+    ],
+    "bodyPart": "forearms",
+    "target": "palmar",
+    "secondaryMuscles": [
+      "forearm"
+    ],
+    "equipment": "none",
+    "muscleGroup": "forearms",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Palm Release targeting palmar.",
+    "instructions": "Pin the ball under the palm on a table Roll in small circles Open and close the fingers as you roll",
+    "steps": [
+      "Pin the ball under the palm on a table",
+      "Roll in small circles",
+      "Open and close the fingers as you roll"
+    ],
+    "formCues": [
+      "Pin the ball under the palm on a table",
+      "Roll in small circles",
+      "Open and close the fingers as you roll"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/palmar-fascia-lacrosse-ball.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/palmar-fascia-lacrosse-ball.jpg"
+    }
+  },
+  {
+    "id": "wkv-plantar-fascia-lacrosse-ball",
+    "name": "Plantar Fascia Release",
+    "aliases": [
+      "Plantar Fascia Lacrosse Ball"
+    ],
+    "bodyPart": "calves",
+    "target": "plantar",
+    "secondaryMuscles": [],
+    "equipment": "none",
+    "muscleGroup": "calves",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Plantar Fascia Release targeting plantar.",
+    "instructions": "Stand and place the ball under the arch Roll heel to toe with light pressure Spend extra time on tender spots",
+    "steps": [
+      "Stand and place the ball under the arch",
+      "Roll heel to toe with light pressure",
+      "Spend extra time on tender spots"
+    ],
+    "formCues": [
+      "Stand and place the ball under the arch",
+      "Roll heel to toe with light pressure",
+      "Spend extra time on tender spots"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/plantar-fascia-lacrosse-ball.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/plantar-fascia-lacrosse-ball.jpg"
+    }
+  },
+  {
+    "id": "wkv-reverse-grip-barbell-curl",
+    "name": "Reverse-Grip EZ Curl",
+    "aliases": [
+      "Reverse Grip Barbell Curl"
+    ],
+    "bodyPart": "forearms",
+    "target": "forearm",
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": "barbell",
+    "muscleGroup": "forearms",
+    "difficulty": "intermediate",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Reverse-Grip EZ Curl targeting forearm.",
+    "instructions": "Overhand grip on the angled part of the bar Keep wrists neutral as you curl Lower under control",
+    "steps": [
+      "Overhand grip on the angled part of the bar",
+      "Keep wrists neutral as you curl",
+      "Lower under control"
+    ],
+    "formCues": [
+      "Overhand grip on the angled part of the bar",
+      "Keep wrists neutral as you curl",
+      "Lower under control"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/reverse-grip-barbell-curl.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/reverse-grip-barbell-curl.jpg"
+    }
+  },
+  {
+    "id": "wkv-seated-barbell-wrist-curl",
+    "name": "Seated Wrist Curl",
+    "aliases": [
+      "Seated Barbell Wrist Curl"
+    ],
+    "bodyPart": "forearms",
+    "target": "forearm",
+    "secondaryMuscles": [],
+    "equipment": "barbell",
+    "muscleGroup": "forearms",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Seated Wrist Curl targeting forearm.",
+    "instructions": "Forearms rest on the thighs, palms up Let the bar roll to the fingertips Curl the wrists up and squeeze",
+    "steps": [
+      "Forearms rest on the thighs, palms up",
+      "Let the bar roll to the fingertips",
+      "Curl the wrists up and squeeze"
+    ],
+    "formCues": [
+      "Forearms rest on the thighs, palms up",
+      "Let the bar roll to the fingertips",
+      "Curl the wrists up and squeeze"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/seated-barbell-wrist-curl.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/seated-barbell-wrist-curl.jpg"
+    }
+  },
+  {
+    "id": "wkv-superman",
+    "name": "Superman",
+    "aliases": [
+      "Superman"
+    ],
+    "bodyPart": "back",
+    "target": "lowerBack",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": "bodyweight",
+    "muscleGroup": "back",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Superman targeting lowerBack.",
+    "instructions": "Lie face down, arms extended Lift arms and legs together Hold two seconds at the top",
+    "steps": [
+      "Lie face down, arms extended",
+      "Lift arms and legs together",
+      "Hold two seconds at the top"
+    ],
+    "formCues": [
+      "Lie face down, arms extended",
+      "Lift arms and legs together",
+      "Hold two seconds at the top"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/superman.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/superman.jpg"
+    }
+  },
+  {
+    "id": "wkv-tall-kneeling-cable-lift",
+    "name": "Kneeling Cable Lift",
+    "aliases": [
+      "Tall Kneeling Cable Lift"
+    ],
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "abs"
+    ],
+    "equipment": "cable",
+    "muscleGroup": "core",
+    "difficulty": "beginner",
+    "compound": false,
+    "unilateral": false,
+    "shortDescription": "Kneeling Cable Lift targeting obliques.",
+    "instructions": "Kneel tall, hips square Lift the rope diagonally across the body Resist rotation on the way back",
+    "steps": [
+      "Kneel tall, hips square",
+      "Lift the rope diagonally across the body",
+      "Resist rotation on the way back"
+    ],
+    "formCues": [
+      "Kneel tall, hips square",
+      "Lift the rope diagonally across the body",
+      "Resist rotation on the way back"
+    ],
+    "commonMistakes": [
+      "Using momentum instead of controlled range of motion."
+    ],
+    "breathing": "Exhale during exertion and inhale on the return phase.",
+    "videos": {
+      "male": "/videos/exercises/tall-kneeling-cable-lift.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/tall-kneeling-cable-lift.jpg"
+    }
   }
 ]
