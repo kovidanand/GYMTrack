@@ -1,13 +1,12 @@
 import React, { useState, useRef, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Lightbulb, AlertTriangle, Check, ExternalLink, Plus, Dumbbell } from 'lucide-react'
+import { Lightbulb, AlertTriangle, ExternalLink, Dumbbell } from 'lucide-react'
 import type { StructuredExerciseGuidance, StructuredWorkoutRecommendation } from '@/types'
 import { ExerciseVideoPlayer } from '@/components/exercise/ExerciseVideoPlayer'
 import { resolveExerciseMedia } from '@/lib/exerciseMedia'
 import { useToast } from '@/components/shared/Toast'
 import { queueExerciseForTodayWorkout } from '@/lib/offline/db'
 import { DEFAULT_EXERCISES } from '@/data/exercisesData'
-import { cn } from '@/lib/utils'
 
 interface AiResponseRendererProps {
   content: string
@@ -182,9 +181,7 @@ function CompactAiExerciseCard({
   useEffect(() => {
     const video = videoRef.current
     if (!video) return
-    
-    let isSubscribed = true
-    
+
     if (isVisible) {
       const playPromise = video.play()
       if (playPromise !== undefined) {
@@ -192,10 +189,6 @@ function CompactAiExerciseCard({
       }
     } else {
       video.pause()
-    }
-    
-    return () => {
-      isSubscribed = false
     }
   }, [isVisible])
 

@@ -1,33 +1,42 @@
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { AuthProvider } from '@/context/AuthContext'
 import { AppLayout } from '@/layouts/AppLayout'
 import { ProtectedRoute } from '@/components/routing/ProtectedRoute'
 import Landing from '@/pages/Landing'
 import { Login, Signup } from '@/pages/Auth'
-import ForgotPassword from '@/pages/ForgotPassword'
-import ResetPassword from '@/pages/ResetPassword'
-import AuthCallback from '@/pages/AuthCallback'
-import Onboarding from '@/pages/Onboarding'
-import Dashboard from '@/pages/Dashboard'
-import Workouts from '@/pages/Workouts'
-import Exercises from '@/pages/Exercises'
-import ExerciseDetail from '@/pages/ExerciseDetail'
-import WorkoutBuilder from '@/pages/WorkoutBuilder'
-import WorkoutDetail from '@/pages/WorkoutDetail'
-import WorkoutRunner from '@/pages/WorkoutRunner'
-import Plans from '@/pages/Plans'
-import PlanBuilder from '@/pages/PlanBuilder'
-import Progress from '@/pages/Progress'
-import Profile from '@/pages/Profile'
-import History from '@/pages/History'
-import SessionDetail from '@/pages/SessionDetail'
-import AiCoach from '@/pages/AiCoach'
-import Nutrition from '@/pages/Nutrition'
+
+const ForgotPassword = lazy(() => import('@/pages/ForgotPassword'))
+const ResetPassword = lazy(() => import('@/pages/ResetPassword'))
+const AuthCallback = lazy(() => import('@/pages/AuthCallback'))
+const Onboarding = lazy(() => import('@/pages/Onboarding'))
+const Dashboard = lazy(() => import('@/pages/Dashboard'))
+const Exercises = lazy(() => import('@/pages/Exercises'))
+const ExerciseDetail = lazy(() => import('@/pages/ExerciseDetail'))
+const WorkoutBuilder = lazy(() => import('@/pages/WorkoutBuilder'))
+const WorkoutDetail = lazy(() => import('@/pages/WorkoutDetail'))
+const WorkoutRunner = lazy(() => import('@/pages/WorkoutRunner'))
+const Plans = lazy(() => import('@/pages/Plans'))
+const PlanBuilder = lazy(() => import('@/pages/PlanBuilder'))
+const Progress = lazy(() => import('@/pages/Progress'))
+const Profile = lazy(() => import('@/pages/Profile'))
+const SessionDetail = lazy(() => import('@/pages/SessionDetail'))
+const AiCoach = lazy(() => import('@/pages/AiCoach'))
+const Nutrition = lazy(() => import('@/pages/Nutrition'))
+
+function PageFallback() {
+  return (
+    <div className="min-h-[50vh] flex items-center justify-center">
+      <div className="w-7 h-7 rounded-full border-2 border-brand-500 border-t-transparent animate-spin" aria-label="Loading page" />
+    </div>
+  )
+}
 
 export default function App() {
   return (
     <AuthProvider>
         <BrowserRouter>
+        <Suspense fallback={<PageFallback />}>
         <Routes>
           {/* Public routes */}
           <Route path="/"                element={<Landing />} />
@@ -68,6 +77,7 @@ export default function App() {
           {/* Fallback */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
+        </Suspense>
       </BrowserRouter>
     </AuthProvider>
   )

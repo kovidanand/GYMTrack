@@ -82,9 +82,9 @@ export function ExerciseVideoPlayer({
 
   // Clean up media resources on unmount so video does not continue playing in background
   useEffect(() => {
+    const video = videoRef.current
     return () => {
       clearWaitingTimer()
-      const video = videoRef.current
       if (video) {
         video.pause()
         video.removeAttribute('src')
