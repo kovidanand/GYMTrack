@@ -59,8 +59,6 @@ export interface Exercise {
 export interface ExerciseMedia {
   exerciseId: string
   videoUrl?: string
-  maleVideoUrl?: string
-  femaleVideoUrl?: string
   thumbnailUrl?: string
   posterUrl?: string
   source?: string

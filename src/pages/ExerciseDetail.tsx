@@ -125,7 +125,6 @@ export default function ExerciseDetail() {
             exerciseName={exercise.name}
             aspectRatio="16/9"
             autoPlay={true}
-            showGenderToggle={true}
             objectFit="cover"
             className="w-full"
           />

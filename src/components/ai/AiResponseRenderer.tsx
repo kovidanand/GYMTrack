@@ -4,7 +4,6 @@ import { Lightbulb, AlertTriangle, Check, ExternalLink, Plus, Dumbbell } from 'l
 import type { StructuredExerciseGuidance, StructuredWorkoutRecommendation } from '@/types'
 import { ExerciseVideoPlayer } from '@/components/exercise/ExerciseVideoPlayer'
 import { resolveExerciseMedia } from '@/lib/exerciseMedia'
-import { useExerciseDemo } from '@/context/ExerciseDemoContext'
 import { useToast } from '@/components/shared/Toast'
 import { queueExerciseForTodayWorkout } from '@/lib/offline/db'
 import { DEFAULT_EXERCISES } from '@/data/exercisesData'
@@ -162,10 +161,8 @@ function CompactAiExerciseCard({
 }) {
   const navigate = useNavigate()
   const toast = useToast()
-  const { resolveDemoVideo } = useExerciseDemo()
   const rawMedia = resolveExerciseMedia(slug)
-  const resolved = resolveDemoVideo(rawMedia)
-  const videoUrl = resolved.videoUrl
+  const videoUrl = rawMedia?.videoUrl
   const videoRef = useRef<HTMLVideoElement>(null)
   const [isVisible, setIsVisible] = useState(false)
   const cardRef = useRef<HTMLDivElement>(null)
@@ -249,11 +246,11 @@ function CompactAiExerciseCard({
           <video
             ref={videoRef}
             src={videoUrl}
-            poster={resolved.posterUrl || rawMedia?.posterUrl || rawMedia?.thumbnailUrl}
+            poster={rawMedia?.posterUrl || rawMedia?.thumbnailUrl}
             muted
             loop
             playsInline
-            preload="none"
+            preload={isVisible ? 'auto' : 'none'}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform"
           />
         ) : rawMedia?.thumbnailUrl ? (
@@ -371,7 +368,6 @@ function AiExerciseGuidanceView({ guidance }: { guidance: StructuredExerciseGuid
           exerciseName={guidance.exercise.name}
           aspectRatio="16/9"
           autoPlay={true}
-          showGenderToggle={true}
           objectFit="cover"
         />
       </div>

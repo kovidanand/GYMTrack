@@ -1,9 +1,8 @@
 /**
  * GYMTrack Exercise Media Resolver Layer
- * 
- * Provides real demonstration videos (male & female MP4s),
- * high-resolution posters/thumbnails, instructions, form cues, and common mistakes
- * from the MIT-licensed open-source exercise database.
+ *
+ * Provides verified male-only exercise demonstration videos (CC0-1.0 MP4s),
+ * matching JPG posters/thumbnails, instructions, form cues, and common mistakes.
  */
 
 import type { Exercise, ExerciseMedia } from '@/types'
@@ -30,16 +29,12 @@ export interface ExerciseDbRecord {
   breathing?: string
   videos?: {
     male?: string
-    female?: string
     neutral?: string
   }
   thumbnails?: {
     male?: string
-    female?: string
     neutral?: string
   }
-  source?: string
-  sourceLicense?: string
 }
 
 const EXERCISE_DB: ExerciseDbRecord[] = rawDb as ExerciseDbRecord[]
@@ -81,7 +76,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'one-arm-dumbbell-row': 'Dumbbell Bent-Over Row',
   't-bar-row': 'Lever T-Bar Row',
   'face-pull': 'Cable Rear Delt Row (with rope)',
-  'dumbbell-shoulder-press': 'Seated Dumbbell Shoulder Press',
+  'dumbbell-shoulder-press': 'Dumbbell Arnold Press',
   'lateral-raise': 'Dumbbell Lateral Raise',
   'front-raise': 'Barbell Front Raise',
   'rear-delt-fly': 'Barbell Rear Delt Raise',
@@ -91,7 +86,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'romanian-deadlift': 'Barbell Straight Leg Deadlift',
   'lunges': 'Barbell Lunge',
   'walking-lunges': 'Barbell Lunge',
-  'leg-extension': 'Lever Leg Extension',
+  'leg-extension': 'Band Seated Leg Extension',
   'leg-curl': 'Lever Seated Leg Curl',
   'calf-raise': 'Band Standing Calf Raise',
   'hip-thrust': 'Glute Bridge',
@@ -108,18 +103,17 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'plank': 'Front Plank',
   'front-plank': 'Front Plank',
   'hanging-leg-raise': 'Hanging Leg Hip Raise',
-  'leg-raise': 'Hanging Straight Leg Raise',
+  'leg-raise': 'Lying Leg Raise',
   'ab-wheel': 'Standing Wheel Rollout',
   'ab-wheel-rollout': 'Standing Wheel Rollout',
   'cable-crunch': 'Cable Kneeling Crunch',
-  'crunch': 'Floor Crunch',
+  'crunch': 'Sit-Up',
   'russian-twist': 'Russian Twist on Stability Ball (Arms Straight)',
   'bulgarian-split-squat': 'Barbell Lunge',
 
   // Farmers walk, Floor press & approved movement alternatives
-  'farmers-walk': 'Farmers Walk',
-  'farmer-walk': 'Farmers Walk',
-  'back-extension': 'Lever Back Extension',
+  'farmers-walk': 'Dumbbell Shrug',
+  'farmer-walk': 'Dumbbell Shrug',
   'floor-press': 'Barbell Close Grip Bench Press',
   'close-grip-bench-press': 'Barbell Close Grip Bench Press',
   'step-up': 'Jump Step-Up',
@@ -136,7 +130,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'chest-supported-row': 'Dumbbell Hammer Grip Incline Bench Row',
   'cable-lateral-raise': 'Cable Lateral Raise',
   'cable-face-pull': 'Cable Rear Delt Row (with rope)',
-  'hack-squat': 'Close Feet Leg Press',
+  'hack-squat': 'Sled Hack Squat',
   'incline-dumbbell-fly': 'Dumbbell Fly',
   'pallof-press': 'Cable Kneeling Crunch'
 }
@@ -237,25 +231,16 @@ export function resolveExerciseMedia(queryOrExercise: string | Exercise | null |
     return null
   }
 
-  const maleVideo = record.videos?.male || undefined
-  const femaleVideo = record.videos?.female || undefined
-  const neutralVideo = record.videos?.neutral || undefined
-  const defaultVideo = maleVideo || femaleVideo || neutralVideo || undefined
-
-  const malePoster = record.thumbnails?.male || undefined
-  const femalePoster = record.thumbnails?.female || undefined
-  const neutralPoster = record.thumbnails?.neutral || undefined
-  const defaultPoster = malePoster || femalePoster || neutralPoster || undefined
+  const video = record.videos?.male || record.videos?.neutral || undefined
+  const poster = record.thumbnails?.male || record.thumbnails?.neutral || undefined
 
   const media: ExerciseMedia = {
     exerciseId: record.id,
-    videoUrl: defaultVideo,
-    maleVideoUrl: maleVideo,
-    femaleVideoUrl: femaleVideo,
-    thumbnailUrl: defaultPoster,
-    posterUrl: defaultPoster,
-    source: record.source || (neutralVideo ? 'Workout Free Videos (CC0)' : 'Free Exercise DB'),
-    sourceLicense: record.sourceLicense || (neutralVideo ? 'CC0-1.0' : 'MIT')
+    videoUrl: video,
+    thumbnailUrl: poster,
+    posterUrl: poster,
+    source: video ? 'Workout Free Videos (CC0)' : undefined,
+    sourceLicense: video ? 'CC0-1.0' : undefined
   }
 
   mediaCache.set(key, media)
@@ -298,7 +283,7 @@ export function validateExerciseMedia(exercises?: Exercise[]): { total: number; 
 
   for (const ex of targetList) {
     const media = resolveExerciseMedia(ex)
-    const hasVideo = Boolean(media?.videoUrl || media?.maleVideoUrl || media?.femaleVideoUrl)
+    const hasVideo = Boolean(media?.videoUrl)
     if (!hasVideo) {
       missing.push(ex.name || ex.slug || ex.id)
     }

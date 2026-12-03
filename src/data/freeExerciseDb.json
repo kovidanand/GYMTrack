@@ -43,10 +43,10 @@
     ],
     "breathing": "Exhale as you rise, inhale as you lower.",
     "videos": {
-      "neutral": "/videos/exercises/hyperextension.mp4"
+      "male": "/videos/exercises/hyperextension.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/hyperextension.jpg"
+      "male": "/images/exercises/hyperextension.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -227,10 +227,10 @@
     ],
     "breathing": "Inhale at the bottom before you pull, exhale as you pull up, and inhale again as you lower under control.",
     "videos": {
-      "neutral": "/videos/exercises/wide-grip-pull-up.mp4"
+      "male": "/videos/exercises/wide-grip-pull-up.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/wide-grip-pull-up.jpg"
+      "male": "/images/exercises/wide-grip-pull-up.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -925,10 +925,10 @@
     ],
     "breathing": "Exhale as you rise, inhale as you lower.",
     "videos": {
-      "neutral": "/videos/exercises/standing-machine-calf-raise.mp4"
+      "male": "/videos/exercises/standing-machine-calf-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/standing-machine-calf-raise.jpg"
+      "male": "/images/exercises/standing-machine-calf-raise.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -1264,10 +1264,10 @@
     ],
     "breathing": "Inhale lowering, exhale rising.",
     "videos": {
-      "neutral": "/videos/exercises/barbell-back-squat.mp4"
+      "male": "/videos/exercises/barbell-back-squat.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/barbell-back-squat.jpg"
+      "male": "/images/exercises/barbell-back-squat.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -1315,15 +1315,9 @@
       "Hips lift off the bench during the press"
     ],
     "breathing": "Inhale as you lower the bar to your chest, and exhale as you press it back up.",
-    "videos": {
-      "neutral": "/videos/exercises/barbell-bench-press.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/barbell-bench-press.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / FitnessScape",
-    "sourceLicense": "CC BY 3.0"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0028",
@@ -1420,10 +1414,10 @@
     ],
     "breathing": "Exhale pressing up, inhale lowering bar.",
     "videos": {
-      "neutral": "/videos/exercises/close-grip-bench-press.mp4"
+      "male": "/videos/exercises/close-grip-bench-press.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/close-grip-bench-press.jpg"
+      "male": "/images/exercises/close-grip-bench-press.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -1471,10 +1465,10 @@
     ],
     "breathing": "Exhale as you curl the bar up, and inhale as you lower it back down under control.",
     "videos": {
-      "neutral": "/videos/exercises/standing-barbell-curl.mp4"
+      "male": "/videos/exercises/standing-barbell-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/standing-barbell-curl.jpg"
+      "male": "/images/exercises/standing-barbell-curl.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -1571,10 +1565,10 @@
     ],
     "breathing": "Inhale at the bottom, exhale as you drag-curl the bar up, and inhale as you lower it back down.",
     "videos": {
-      "neutral": "/videos/exercises/standing-barbell-curl.mp4"
+      "male": "/videos/exercises/standing-barbell-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/standing-barbell-curl.jpg"
+      "male": "/images/exercises/standing-barbell-curl.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -1719,10 +1713,10 @@
     ],
     "breathing": "Inhale as you lower the bar to your chest, and exhale as you press it back up.",
     "videos": {
-      "neutral": "/videos/exercises/incline-bench-press.mp4"
+      "male": "/videos/exercises/incline-bench-press.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/incline-bench-press.jpg"
+      "male": "/images/exercises/incline-bench-press.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -2005,10 +1999,10 @@
     ],
     "breathing": "Inhale before each rep, exhale as you shrug your shoulders up, and inhale as you lower back down.",
     "videos": {
-      "neutral": "/videos/exercises/barbell-shrug.mp4"
+      "male": "/videos/exercises/barbell-shrug.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/barbell-shrug.jpg"
+      "male": "/images/exercises/barbell-shrug.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -2108,10 +2102,10 @@
     ],
     "breathing": "Inhale and brace before hinging down, then exhale as you drive your hips forward to stand up.",
     "videos": {
-      "neutral": "/videos/exercises/stiff-leg-deadlift.mp4"
+      "male": "/videos/exercises/stiff-leg-deadlift.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/stiff-leg-deadlift.jpg"
+      "male": "/images/exercises/stiff-leg-deadlift.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -2160,10 +2154,10 @@
     ],
     "breathing": "Exhale as you row up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/bent-over-row.mp4"
+      "male": "/videos/exercises/bent-over-row.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/bent-over-row.jpg"
+      "male": "/images/exercises/bent-over-row.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -2209,10 +2203,10 @@
     ],
     "breathing": "Exhale as you lift, inhale as you lower.",
     "videos": {
-      "neutral": "/videos/exercises/barbell-upright-row.mp4"
+      "male": "/videos/exercises/barbell-upright-row.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/barbell-upright-row.jpg"
+      "male": "/images/exercises/barbell-upright-row.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -2681,10 +2675,10 @@
     ],
     "breathing": "Exhale as you pull down, inhale as you return up.",
     "videos": {
-      "neutral": "/videos/exercises/lat-pull-down.mp4"
+      "male": "/videos/exercises/lat-pull-down.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/lat-pull-down.jpg"
+      "male": "/images/exercises/lat-pull-down.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -2737,10 +2731,10 @@
     ],
     "breathing": "Inhale as you return the handles to the start, and exhale as you pull your arms out and back.",
     "videos": {
-      "neutral": "/videos/exercises/bent-over-low-pulley-rear-delt-fly.mp4"
+      "male": "/videos/exercises/bent-over-low-pulley-rear-delt-fly.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/bent-over-low-pulley-rear-delt-fly.jpg"
+      "male": "/images/exercises/bent-over-low-pulley-rear-delt-fly.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -2887,10 +2881,10 @@
     ],
     "breathing": "Inhale as you lower the rope toward your forehead, and exhale as you straighten your elbows back to the start.",
     "videos": {
-      "neutral": "/videos/exercises/ez-bar-skullcrusher.mp4"
+      "male": "/videos/exercises/ez-bar-skullcrusher.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/ez-bar-skullcrusher.jpg"
+      "male": "/images/exercises/ez-bar-skullcrusher.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -3129,10 +3123,10 @@
     ],
     "breathing": "Exhale as you row and rotate, inhale as you extend and return.",
     "videos": {
-      "neutral": "/videos/exercises/seated-cable-row.mp4"
+      "male": "/videos/exercises/seated-cable-row.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/seated-cable-row.jpg"
+      "male": "/images/exercises/seated-cable-row.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -3182,10 +3176,10 @@
     ],
     "breathing": "Inhale as the bar rises, and exhale as you pull the bar down to your upper chest.",
     "videos": {
-      "neutral": "/videos/exercises/lat-pull-down.mp4"
+      "male": "/videos/exercises/lat-pull-down.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/lat-pull-down.jpg"
+      "male": "/images/exercises/lat-pull-down.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -3573,8 +3567,12 @@
       "Letting the weight snap back down without control"
     ],
     "breathing": "Inhale at the start, exhale as you lift and rotate across the body, then inhale as you return under control.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/split-stance-cable-lift.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/split-stance-cable-lift.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -3673,10 +3671,10 @@
     ],
     "breathing": "Inhale as the bar rises to the start, and exhale as you pull it down toward your thighs.",
     "videos": {
-      "neutral": "/videos/exercises/straight-arm-lat-pull-down.mp4"
+      "male": "/videos/exercises/straight-arm-lat-pull-down.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/straight-arm-lat-pull-down.jpg"
+      "male": "/images/exercises/straight-arm-lat-pull-down.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -3771,8 +3769,12 @@
       "Shrugging the shoulders toward the ears"
     ],
     "breathing": "Exhale as you rotate and pull the handle across your body; inhale as you return under control.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/tall-kneeling-cable-chop.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/tall-kneeling-cable-chop.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -4084,10 +4086,10 @@
     ],
     "breathing": "Inhale as you lower, exhale as you press up.",
     "videos": {
-      "neutral": "/videos/exercises/chest-dip.mp4"
+      "male": "/videos/exercises/chest-dip.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/chest-dip.jpg"
+      "male": "/images/exercises/chest-dip.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -4269,10 +4271,10 @@
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/leg-press.mp4"
+      "male": "/videos/exercises/leg-press.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/leg-press.jpg"
+      "male": "/images/exercises/leg-press.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -4891,15 +4893,9 @@
       "Bending the wrists back instead of keeping them neutral"
     ],
     "breathing": "Exhale as you curl the dumbbells up, and inhale as you lower them back down.",
-    "videos": {
-      "neutral": "/videos/exercises/dumbbell-bicep-curl.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-bicep-curl.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0296",
@@ -5431,10 +5427,10 @@
     ],
     "breathing": "Exhale as you curl up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/incline-dumbbell-curl.mp4"
+      "male": "/videos/exercises/incline-dumbbell-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/incline-dumbbell-curl.jpg"
+      "male": "/images/exercises/incline-dumbbell-curl.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -5482,10 +5478,10 @@
     ],
     "breathing": "Inhale as you lower the dumbbells and exhale as you curl them up.",
     "videos": {
-      "neutral": "/videos/exercises/incline-dumbbell-curl.mp4"
+      "male": "/videos/exercises/incline-dumbbell-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/incline-dumbbell-curl.jpg"
+      "male": "/images/exercises/incline-dumbbell-curl.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -6020,10 +6016,10 @@
     ],
     "breathing": "Exhale as you raise the dumbbells to the sides, and inhale as you lower them back down under control.",
     "videos": {
-      "neutral": "/videos/exercises/dumbbell-lateral-raise.mp4"
+      "male": "/videos/exercises/dumbbell-lateral-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-lateral-raise.jpg"
+      "male": "/images/exercises/dumbbell-lateral-raise.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -6944,10 +6940,10 @@
     ],
     "breathing": "Exhale as you raise the dumbbells out to the sides, and inhale as you lower them back down.",
     "videos": {
-      "neutral": "/videos/exercises/dumbbell-lateral-raise.mp4"
+      "male": "/videos/exercises/dumbbell-lateral-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-lateral-raise.jpg"
+      "male": "/images/exercises/dumbbell-lateral-raise.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -7044,14 +7040,12 @@
     ],
     "breathing": "Exhale as you curl the dumbbell up, and inhale as you lower it back down under control.",
     "videos": {
-      "neutral": "/videos/exercises/dumbbell-hammer-preacher-curl.mp4"
+      "male": "/videos/exercises/dumbbell-hammer-preacher-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-hammer-preacher-curl.jpg"
+      "male": "/images/exercises/dumbbell-hammer-preacher-curl.jpg"
     },
-    "matchType": "NO_MATCH",
-    "source": "Workout Free Videos (CC0)",
-    "sourceLicense": "CC0-1.0"
+    "matchType": "NO_MATCH"
   },
   {
     "id": "2188",
@@ -7146,10 +7140,10 @@
     ],
     "breathing": "Exhale as you shrug your shoulders up, and inhale as you lower them back down.",
     "videos": {
-      "neutral": "/videos/exercises/dumbbell-shrug.mp4"
+      "male": "/videos/exercises/dumbbell-shrug.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-shrug.jpg"
+      "male": "/images/exercises/dumbbell-shrug.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -7396,10 +7390,10 @@
     ],
     "breathing": "Inhale as you lower your heels, and exhale as you press up onto your toes.",
     "videos": {
-      "neutral": "/videos/exercises/standing-machine-calf-raise.mp4"
+      "male": "/videos/exercises/standing-machine-calf-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/standing-machine-calf-raise.jpg"
+      "male": "/images/exercises/standing-machine-calf-raise.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -7823,10 +7817,10 @@
     ],
     "breathing": "Inhale lowering bar, exhale extending arms.",
     "videos": {
-      "neutral": "/videos/exercises/ez-bar-skullcrusher.mp4"
+      "male": "/videos/exercises/ez-bar-skullcrusher.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/ez-bar-skullcrusher.jpg"
+      "male": "/images/exercises/ez-bar-skullcrusher.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -8102,15 +8096,9 @@
       "Not breathing properly"
     ],
     "breathing": "Exhale as you crunch up, inhale as you lower down.",
-    "videos": {
-      "neutral": "/videos/exercises/crunch.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/crunch.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0464",
@@ -8246,10 +8234,10 @@
     ],
     "breathing": "Exhale as you lift hips, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/barbell-hip-thrust.mp4"
+      "male": "/videos/exercises/barbell-hip-thrust.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/barbell-hip-thrust.jpg"
+      "male": "/images/exercises/barbell-hip-thrust.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -8298,15 +8286,9 @@
       "Only lifting the knees halfway with no hip curl"
     ],
     "breathing": "Exhale as you raise your knees and curl your hips up; inhale as you lower back to the hang.",
-    "videos": {
-      "neutral": "/videos/exercises/hanging-crunches.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/hanging-crunches.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / FitnessScape",
-    "sourceLicense": "CC BY 3.0"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0474",
@@ -8351,15 +8333,9 @@
       "Bending knees or arching back"
     ],
     "breathing": "Exhale as you lift legs, inhale as you lower.",
-    "videos": {
-      "neutral": "/videos/exercises/hanging-leg-raise.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/hanging-leg-raise.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / FitnessScape",
-    "sourceLicense": "CC BY 3.0"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0257",
@@ -9388,15 +9364,9 @@
       "Hyperextending far past upright at the top"
     ],
     "breathing": "Inhale as you lean forward, then exhale as you extend back to an upright position.",
-    "videos": {
-      "neutral": "/videos/exercises/machine-back-extension.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/machine-back-extension.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0581",
@@ -9682,15 +9652,9 @@
       "Lifting the hips or lower back off the seat."
     ],
     "breathing": "Exhale as you straighten your knees, and inhale as you lower the pad back down.",
-    "videos": {
-      "neutral": "/videos/exercises/leg-extension.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/leg-extension.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / Your Move",
-    "sourceLicense": "CC BY-SA 4.0"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0577",
@@ -9735,15 +9699,9 @@
       "Allowing wrists to bend"
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
-    "videos": {
-      "neutral": "/videos/exercises/machine-chest-press.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/machine-chest-press.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0586",
@@ -9986,10 +9944,10 @@
     ],
     "breathing": "Inhale as you lower your heels, and exhale as you press up onto the balls of your feet.",
     "videos": {
-      "neutral": "/videos/exercises/seated-calf-raise.mp4"
+      "male": "/videos/exercises/seated-calf-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/seated-calf-raise.jpg"
+      "male": "/images/exercises/seated-calf-raise.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -10036,15 +9994,9 @@
       "Partial range of motion"
     ],
     "breathing": "Exhale as you crunch down, inhale as you return up.",
-    "videos": {
-      "neutral": "/videos/exercises/machine-ab-crunch.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/machine-ab-crunch.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "1451",
@@ -10139,14 +10091,12 @@
     ],
     "breathing": "Exhale as you press your knees outward, and inhale as you return to the starting position.",
     "videos": {
-      "neutral": "/videos/exercises/cable-hip-abduction.mp4"
+      "male": "/videos/exercises/cable-hip-abduction.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/cable-hip-abduction.jpg"
+      "male": "/images/exercises/cable-hip-abduction.jpg"
     },
-    "matchType": "NO_MATCH",
-    "source": "Workout Free Videos (CC0)",
-    "sourceLicense": "CC0-1.0"
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0598",
@@ -10194,14 +10144,12 @@
     ],
     "breathing": "Exhale as you press your legs together, and inhale as you return to the starting position.",
     "videos": {
-      "neutral": "/videos/exercises/hip-adduction-machine.mp4"
+      "male": "/videos/exercises/hip-adduction-machine.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/hip-adduction-machine.jpg"
+      "male": "/images/exercises/hip-adduction-machine.jpg"
     },
-    "matchType": "NO_MATCH",
-    "source": "Workout Free Videos (CC0)",
-    "sourceLicense": "CC0-1.0"
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0599",
@@ -10249,10 +10197,10 @@
     ],
     "breathing": "Exhale as you curl the pad down, and inhale as you return it to the starting position.",
     "videos": {
-      "neutral": "/videos/exercises/seated-leg-curl.mp4"
+      "male": "/videos/exercises/seated-leg-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/seated-leg-curl.jpg"
+      "male": "/images/exercises/seated-leg-curl.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -10537,10 +10485,10 @@
     ],
     "breathing": "Exhale as you row up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/machine-t-bar-row.mp4"
+      "male": "/videos/exercises/machine-t-bar-row.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/machine-t-bar-row.jpg"
+      "male": "/images/exercises/machine-t-bar-row.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -10588,15 +10536,9 @@
       "Upper arms swing back and forth during the rep."
     ],
     "breathing": "Inhale as you bend your elbows to lower the handles, and exhale as you straighten your arms to press them away.",
-    "videos": {
-      "neutral": "/videos/exercises/machine-tricep-extension.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/machine-tricep-extension.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "drv-lying-hip-lift-on-stability-ball",
@@ -10687,10 +10629,10 @@
     ],
     "breathing": "Exhale as you raise legs, inhale as you lower.",
     "videos": {
-      "neutral": "/videos/exercises/lying-floor-leg-raise.mp4"
+      "male": "/videos/exercises/lying-floor-leg-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/lying-floor-leg-raise.jpg"
+      "male": "/images/exercises/lying-floor-leg-raise.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -10825,10 +10767,10 @@
     ],
     "breathing": "Exhale as you lift legs, inhale as you lower.",
     "videos": {
-      "neutral": "/videos/exercises/lying-floor-leg-raise.mp4"
+      "male": "/videos/exercises/lying-floor-leg-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/lying-floor-leg-raise.jpg"
+      "male": "/images/exercises/lying-floor-leg-raise.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -10973,10 +10915,10 @@
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/military-press.mp4"
+      "male": "/videos/exercises/military-press.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/military-press.jpg"
+      "male": "/images/exercises/military-press.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -11425,10 +11367,10 @@
     ],
     "breathing": "Exhale as you pull up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/wide-grip-pull-up.mp4"
+      "male": "/videos/exercises/wide-grip-pull-up.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/wide-grip-pull-up.jpg"
+      "male": "/images/exercises/wide-grip-pull-up.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -11478,10 +11420,10 @@
     ],
     "breathing": "Exhale as you pull up, inhale as you lower down.",
     "videos": {
-      "neutral": "/videos/exercises/wide-grip-pull-up.mp4"
+      "male": "/videos/exercises/wide-grip-pull-up.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/wide-grip-pull-up.jpg"
+      "male": "/images/exercises/wide-grip-pull-up.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -11527,15 +11469,9 @@
       "Incomplete range of motion"
     ],
     "breathing": "Inhale as you lower, exhale as you push up.",
-    "videos": {
-      "neutral": "/videos/exercises/push-up.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/push-up.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0668",
@@ -12421,10 +12357,10 @@
     ],
     "breathing": "Exhale as you row back, inhale as you extend forward.",
     "videos": {
-      "neutral": "/videos/exercises/seated-cable-row.mp4"
+      "male": "/videos/exercises/seated-cable-row.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/seated-cable-row.jpg"
+      "male": "/images/exercises/seated-cable-row.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -12472,10 +12408,10 @@
     ],
     "breathing": "Exhale as you pull, inhale as you extend arms.",
     "videos": {
-      "neutral": "/videos/exercises/seated-cable-row.mp4"
+      "male": "/videos/exercises/seated-cable-row.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/seated-cable-row.jpg"
+      "male": "/images/exercises/seated-cable-row.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -12569,15 +12505,9 @@
       "Pressing weights out in front"
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
-    "videos": {
-      "neutral": "/videos/exercises/dumbbell-shoulder-press.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-shoulder-press.jpg"
-    },
-    "matchType": "NO_MATCH",
-    "source": "Wikimedia Commons / CDC",
-    "sourceLicense": "Public Domain"
+    "videos": {},
+    "thumbnails": {},
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0690",
@@ -13265,10 +13195,10 @@
     ],
     "breathing": "Exhale as you rise, inhale as you lower.",
     "videos": {
-      "neutral": "/videos/exercises/sit-up.mp4"
+      "male": "/videos/exercises/sit-up.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/sit-up.jpg"
+      "male": "/images/exercises/sit-up.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -13313,10 +13243,10 @@
     ],
     "breathing": "Exhale on the ascent, inhale on the descent.",
     "videos": {
-      "neutral": "/videos/exercises/sit-up.mp4"
+      "male": "/videos/exercises/sit-up.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/sit-up.jpg"
+      "male": "/images/exercises/sit-up.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -13365,10 +13295,10 @@
     ],
     "breathing": "Inhale as you lower your heels, and exhale as you press through the balls of your feet to raise them.",
     "videos": {
-      "neutral": "/videos/exercises/45-degree-leg-press-calf-raise.mp4"
+      "male": "/videos/exercises/45-degree-leg-press-calf-raise.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/45-degree-leg-press-calf-raise.jpg"
+      "male": "/images/exercises/45-degree-leg-press-calf-raise.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -13418,10 +13348,10 @@
     ],
     "breathing": "Inhale as you lower the platform, exhale as you press it back up.",
     "videos": {
-      "neutral": "/videos/exercises/leg-press.mp4"
+      "male": "/videos/exercises/leg-press.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/leg-press.jpg"
+      "male": "/images/exercises/leg-press.jpg"
     },
     "matchType": "VERIFIED_VARIATION"
   },
@@ -13473,10 +13403,10 @@
     ],
     "breathing": "Inhale as you lower the sled, then exhale as you press it back up.",
     "videos": {
-      "neutral": "/videos/exercises/machine-hack-squat.mp4"
+      "male": "/videos/exercises/machine-hack-squat.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/machine-hack-squat.jpg"
+      "male": "/images/exercises/machine-hack-squat.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -13903,10 +13833,10 @@
     ],
     "breathing": "Exhale as you curl in, inhale as you extend out.",
     "videos": {
-      "neutral": "/videos/exercises/exercise-ball-leg-curl.mp4"
+      "male": "/videos/exercises/exercise-ball-leg-curl.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/exercise-ball-leg-curl.jpg"
+      "male": "/images/exercises/exercise-ball-leg-curl.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -14719,10 +14649,10 @@
     ],
     "breathing": "Inhale as you lower down, exhale as you push up.",
     "videos": {
-      "neutral": "/videos/exercises/weighted-tricep-dips.mp4"
+      "male": "/videos/exercises/weighted-tricep-dips.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/weighted-tricep-dips.jpg"
+      "male": "/images/exercises/weighted-tricep-dips.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -14956,14 +14886,12 @@
     ],
     "breathing": "Exhale as you crunch and extend, inhale as you return.",
     "videos": {
-      "neutral": "/videos/exercises/weighted-crunch.mp4"
+      "male": "/videos/exercises/weighted-crunch.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/weighted-crunch.jpg"
+      "male": "/images/exercises/weighted-crunch.jpg"
     },
-    "matchType": "NO_MATCH",
-    "source": "Workout Free Videos (CC0)",
-    "sourceLicense": "CC0-1.0"
+    "matchType": "NO_MATCH"
   },
   {
     "id": "0846",
@@ -15154,10 +15082,10 @@
     ],
     "breathing": "Exhale as you pull the bar down, inhale as you return to start.",
     "videos": {
-      "neutral": "/videos/exercises/lat-pull-down.mp4"
+      "male": "/videos/exercises/lat-pull-down.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/lat-pull-down.jpg"
+      "male": "/images/exercises/lat-pull-down.jpg"
     },
     "matchType": "EXACT_MATCH"
   },
@@ -15215,57 +15143,11 @@
     "target": "pectorals",
     "equipment": "dumbbell",
     "videos": {
-      "neutral": "/videos/exercises/dumbbell-bench-press.mp4"
+      "male": "/videos/exercises/dumbbell-bench-press.mp4"
     },
     "thumbnails": {
-      "neutral": "/images/exercises/dumbbell-bench-press.jpg"
+      "male": "/images/exercises/dumbbell-bench-press.jpg"
     },
     "matchType": "EXACT_MATCH"
-  },
-  {
-    "id": "wkv-farmers-walk",
-    "name": "Farmers Walk",
-    "aliases": [
-      "Farmer Walk",
-      "Kettlebell Farmer Walks"
-    ],
-    "bodyPart": "full body",
-    "target": "forearms",
-    "secondaryMuscles": [
-      "traps",
-      "core",
-      "quads",
-      "glutes"
-    ],
-    "equipment": "kettlebell",
-    "muscleGroup": "full_body",
-    "difficulty": "beginner",
-    "compound": true,
-    "unilateral": false,
-    "shortDescription": "Loaded carry walking upright with heavy weights held at your sides.",
-    "instructions": "Stand tall holding a kettlebell or dumbbell at your side, brace your core, and walk forward with controlled steps.",
-    "steps": [
-      "Lift the weight from the floor with a neutral spine.",
-      "Brace your core, pull your shoulders down and back, and walk forward steadily.",
-      "Keep your torso upright without leaning to one side."
-    ],
-    "formCues": [
-      "Keep shoulders packed down",
-      "Brace core throughout",
-      "Take short controlled steps"
-    ],
-    "commonMistakes": [
-      "Rounding the lower back",
-      "Shrugging shoulders up toward ears"
-    ],
-    "breathing": "Breathe steadily behind a braced core.",
-    "videos": {
-      "neutral": "/videos/exercises/farmers-walk.mp4"
-    },
-    "thumbnails": {
-      "neutral": "/images/exercises/farmers-walk.jpg"
-    },
-    "source": "Wikimedia Commons / Taco fleur",
-    "sourceLicense": "CC BY-SA 4.0"
   }
 ]

@@ -2,7 +2,6 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 import { Play, Pause, AlertCircle, Loader2, RotateCcw } from 'lucide-react'
 import type { ExerciseMedia } from '@/types'
 import { cn } from '@/lib/utils'
-import { useExerciseDemo, type DemoGender } from '@/context/ExerciseDemoContext'
 
 interface ExerciseVideoPlayerProps {
   media?: ExerciseMedia | null
@@ -11,9 +10,7 @@ interface ExerciseVideoPlayerProps {
   aspectRatio?: '16/9' | '4/3' | 'square' | 'auto'
   autoPlay?: boolean
   showControls?: boolean
-  showGenderToggle?: boolean
   objectFit?: 'cover' | 'contain'
-  preferredGender?: DemoGender
 }
 
 export function ExerciseVideoPlayer({
@@ -23,18 +20,10 @@ export function ExerciseVideoPlayer({
   aspectRatio = '16/9',
   autoPlay = true,
   showControls = false,
-  showGenderToggle = true,
   objectFit = 'cover',
-  preferredGender,
 }: ExerciseVideoPlayerProps) {
-  const { demoGender, setDemoGender, resolveDemoVideo } = useExerciseDemo()
-  const targetGender = preferredGender || demoGender
-
-  const resolved = resolveDemoVideo(media, targetGender)
-  const currentVideoUrl = resolved.videoUrl
-  const currentPosterUrl = resolved.posterUrl
-  const isFallback = resolved.isFallback
-  const activeGender = resolved.activeGender
+  const currentVideoUrl = media?.videoUrl
+  const currentPosterUrl = media?.posterUrl || media?.thumbnailUrl
 
   const [isPlaying, setIsPlaying] = useState(autoPlay)
   const [hasError, setHasError] = useState(false)
@@ -115,12 +104,6 @@ export function ExerciseVideoPlayer({
       setIsPlaying(false)
     }
   }, [])
-
-  const handleSwitchGender = useCallback((gender: DemoGender) => {
-    if (gender === targetGender) return
-    // Instant switch without blanking previous frame
-    setDemoGender(gender)
-  }, [targetGender, setDemoGender])
 
   const handleRetryPlayback = useCallback(() => {
     const video = videoRef.current
@@ -255,56 +238,13 @@ export function ExerciseVideoPlayer({
           objectFit === 'cover' ? 'object-cover' : 'object-contain',
           isLoaded ? 'opacity-100' : 'opacity-90'
         )}
-        aria-label={`${exerciseName} ${activeGender} exercise demonstration`}
+        aria-label={`${exerciseName} exercise demonstration`}
       />
 
       {/* Buffering Spinner */}
       {isBuffering && !hasError && (
         <div className="absolute inset-0 flex items-center justify-center bg-black/25 pointer-events-none z-10">
           <Loader2 className="w-7 h-7 text-white/90 animate-spin" />
-        </div>
-      )}
-
-      {/* Top Left: Gender Switcher Badge (Male / Female Demo) */}
-      {showGenderToggle && (
-        <div className="absolute top-3 left-3 z-20 flex items-center gap-1.5 flex-wrap">
-          <div className="flex items-center p-0.5 bg-black/60 backdrop-blur-md rounded-full border border-white/15 text-[11px] font-medium text-white/90 shadow-md">
-            <button
-              type="button"
-              onClick={() => handleSwitchGender('male')}
-              id={`video-toggle-male-${exerciseName.replace(/\s+/g, '-').toLowerCase()}`}
-              className={cn(
-                'px-2.5 py-0.5 rounded-full transition-all text-xs font-semibold',
-                activeGender === 'male'
-                  ? 'bg-brand-500 text-white shadow-xs font-bold'
-                  : 'text-white/70 hover:text-white'
-              )}
-              aria-label="Show male demonstration"
-            >
-              Male
-            </button>
-            <button
-              type="button"
-              onClick={() => handleSwitchGender('female')}
-              id={`video-toggle-female-${exerciseName.replace(/\s+/g, '-').toLowerCase()}`}
-              className={cn(
-                'px-2.5 py-0.5 rounded-full transition-all text-xs font-semibold',
-                activeGender === 'female'
-                  ? 'bg-brand-500 text-white shadow-xs font-bold'
-                  : 'text-white/70 hover:text-white'
-              )}
-              aria-label="Show female demonstration"
-            >
-              Female
-            </button>
-          </div>
-
-          {/* Graceful Fallback Notice Pill */}
-          {isFallback && resolved.fallbackMessage && (
-            <span className="text-[10px] font-medium bg-black/70 backdrop-blur-md text-amber-200 px-2 py-0.5 rounded-full border border-amber-400/30 shadow-xs">
-              Showing {activeGender} variant
-            </span>
-          )}
         </div>
       )}
 

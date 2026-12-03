@@ -58,8 +58,6 @@ export interface ExerciseDetailsData {
   tips: string[]
   common_mistakes: string[]
   video_url?: string
-  male_video_url?: string
-  female_video_url?: string
   poster_url?: string
 }
 
@@ -439,8 +437,6 @@ export function get_exercise_details(exerciseQuery: string): ExerciseDetailsData
     tips,
     common_mistakes,
     video_url: media?.videoUrl,
-    male_video_url: media?.maleVideoUrl,
-    female_video_url: media?.femaleVideoUrl,
     poster_url: media?.posterUrl || media?.thumbnailUrl
   }
 }

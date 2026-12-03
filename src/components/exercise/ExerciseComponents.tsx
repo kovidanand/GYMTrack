@@ -4,7 +4,6 @@ import type { Exercise } from '@/types'
 import { MuscleGroupBadge } from '@/components/shared'
 import { Dumbbell, Heart } from 'lucide-react'
 import { getExerciseVisual, resolveExerciseMedia } from '@/lib/exerciseMedia'
-import { useExerciseDemo, type DemoGender } from '@/context/ExerciseDemoContext'
 
 // ─── Muscle Group Visual ────────────────────────────────────────────────────────
 
@@ -42,15 +41,12 @@ interface ExerciseMediaProps {
   exercise: Exercise
   variant?: 'card' | 'detail' | 'thumbnail'
   className?: string
-  preferredGender?: DemoGender
 }
 
-export function ExerciseMedia({ exercise, variant = 'card', className, preferredGender }: ExerciseMediaProps) {
-  const { demoGender, resolveDemoVideo } = useExerciseDemo()
+export function ExerciseMedia({ exercise, variant = 'card', className }: ExerciseMediaProps) {
   const media = resolveExerciseMedia(exercise)
-  const resolved = resolveDemoVideo(media, preferredGender || demoGender)
-  const videoUrl = resolved.videoUrl
-  const posterUrl = resolved.posterUrl || getExerciseVisual(exercise.slug, exercise.image_url)
+  const videoUrl = media?.videoUrl
+  const posterUrl = media?.posterUrl || media?.thumbnailUrl || getExerciseVisual(exercise.slug, exercise.image_url)
 
   const videoRef = useRef<HTMLVideoElement>(null)
   const containerRef = useRef<HTMLDivElement>(null)

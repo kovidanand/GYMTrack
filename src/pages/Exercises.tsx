@@ -6,7 +6,6 @@ import { ExerciseCard, FilterChips } from '@/components/exercise/ExerciseCompone
 import { ExerciseSkeleton } from '@/components/exercise/ExerciseSkeleton'
 import { ExerciseLogModal } from '@/components/exercise/ExerciseLogModal'
 import { useExercises, type SortOption } from '@/hooks/useExercises'
-import { useExerciseDemo } from '@/context/ExerciseDemoContext'
 import type { Exercise } from '@/types'
 import { cn } from '@/lib/utils'
 
@@ -62,7 +61,6 @@ export default function Exercises() {
     resetFilters, activeFilterCount, toggleFavorite
   } = useExercises()
 
-  const { demoGender, setDemoGender } = useExerciseDemo()
   const [showFilters, setShowFilters] = useState(false)
   const [loggingExercise, setLoggingExercise] = useState<Exercise | null>(null)
 
@@ -90,40 +88,8 @@ export default function Exercises() {
           className="flex-1 w-full"
         />
         
-        {/* Row 2 on mobile: Gender Switch, Recommended Dropdown, Filters Button */}
+        {/* Row 2 on mobile: Recommended Dropdown, Filters Button */}
         <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
-          {/* Demonstration Gender Variant Switch */}
-          <div className="flex items-center bg-surface-100 p-0.5 rounded-xl border border-surface-200 shadow-2xs shrink-0" role="group" aria-label="Exercise demonstration variant">
-            <button
-              type="button"
-              onClick={() => setDemoGender('male')}
-              id="library-demo-male-btn"
-              className={cn(
-                "px-2.5 py-1.5 rounded-lg text-xs font-bold transition-all min-h-[38px] flex items-center justify-center",
-                demoGender === 'male'
-                  ? "bg-white text-surface-900 shadow-xs border border-surface-200/80 font-black"
-                  : "text-surface-600 hover:text-surface-900"
-              )}
-              aria-label="Show male demonstrations"
-            >
-              Male
-            </button>
-            <button
-              type="button"
-              onClick={() => setDemoGender('female')}
-              id="library-demo-female-btn"
-              className={cn(
-                "px-2.5 py-1.5 rounded-lg text-xs font-bold transition-all min-h-[38px] flex items-center justify-center",
-                demoGender === 'female'
-                  ? "bg-white text-surface-900 shadow-xs border border-surface-200/80 font-black"
-                  : "text-surface-600 hover:text-surface-900"
-              )}
-              aria-label="Show female demonstrations"
-            >
-              Female
-            </button>
-          </div>
-
           {/* Sort Dropdown - generous width so 'Recommended' is never cut off */}
           <select 
             className="input-base py-2 pl-2.5 pr-7 flex-1 min-w-[140px] sm:w-40 text-xs sm:text-sm bg-white font-medium min-h-[40px] cursor-pointer shadow-2xs"
