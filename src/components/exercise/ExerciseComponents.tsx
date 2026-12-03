@@ -116,7 +116,7 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
       setIsPlaying(false)
       video.pause()
       video.src = videoUrl
-      video.preload = 'metadata'
+      video.preload = 'auto'
       video.muted = true
       video.defaultMuted = true
       video.playsInline = true
@@ -201,7 +201,7 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
           muted
           loop
           playsInline
-          preload={hasEnteredViewport ? 'metadata' : 'none'}
+          preload={hasEnteredViewport ? 'auto' : 'none'}
           onLoadedData={() => {
             setVideoLoaded(true)
           }}
@@ -214,6 +214,13 @@ export function ExerciseMedia({ exercise, variant = 'card', className, preferred
           onPlaying={() => {
             setIsPlaying(true)
             setVideoLoaded(true)
+          }}
+          onEnded={(e) => {
+            const el = e.currentTarget
+            if (el.loop && shouldPlay) {
+              el.currentTime = 0
+              el.play().catch(() => {})
+            }
           }}
           onError={(e) => {
             const el = e.currentTarget

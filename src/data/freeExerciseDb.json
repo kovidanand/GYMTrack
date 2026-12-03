@@ -1315,9 +1315,15 @@
       "Hips lift off the bench during the press"
     ],
     "breathing": "Inhale as you lower the bar to your chest, and exhale as you press it back up.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/barbell-bench-press.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/barbell-bench-press.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / FitnessScape",
+    "sourceLicense": "CC BY 3.0"
   },
   {
     "id": "0028",
@@ -4885,9 +4891,15 @@
       "Bending the wrists back instead of keeping them neutral"
     ],
     "breathing": "Exhale as you curl the dumbbells up, and inhale as you lower them back down.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/dumbbell-bicep-curl.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/dumbbell-bicep-curl.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "0296",
@@ -7031,9 +7043,15 @@
       "Bending the wrist back as the dumbbell rises"
     ],
     "breathing": "Exhale as you curl the dumbbell up, and inhale as you lower it back down under control.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/dumbbell-hammer-preacher-curl.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/dumbbell-hammer-preacher-curl.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Workout Free Videos (CC0)",
+    "sourceLicense": "CC0-1.0"
   },
   {
     "id": "2188",
@@ -8084,9 +8102,15 @@
       "Not breathing properly"
     ],
     "breathing": "Exhale as you crunch up, inhale as you lower down.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/crunch.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/crunch.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "0464",
@@ -8274,9 +8298,15 @@
       "Only lifting the knees halfway with no hip curl"
     ],
     "breathing": "Exhale as you raise your knees and curl your hips up; inhale as you lower back to the hang.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/hanging-crunches.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/hanging-crunches.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / FitnessScape",
+    "sourceLicense": "CC BY 3.0"
   },
   {
     "id": "0474",
@@ -8321,9 +8351,15 @@
       "Bending knees or arching back"
     ],
     "breathing": "Exhale as you lift legs, inhale as you lower.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/hanging-leg-raise.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/hanging-leg-raise.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / FitnessScape",
+    "sourceLicense": "CC BY 3.0"
   },
   {
     "id": "0257",
@@ -9352,9 +9388,15 @@
       "Hyperextending far past upright at the top"
     ],
     "breathing": "Inhale as you lean forward, then exhale as you extend back to an upright position.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/machine-back-extension.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/machine-back-extension.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "0581",
@@ -9640,9 +9682,15 @@
       "Lifting the hips or lower back off the seat."
     ],
     "breathing": "Exhale as you straighten your knees, and inhale as you lower the pad back down.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/leg-extension.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/leg-extension.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / Your Move",
+    "sourceLicense": "CC BY-SA 4.0"
   },
   {
     "id": "0577",
@@ -9687,9 +9735,15 @@
       "Allowing wrists to bend"
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/machine-chest-press.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/machine-chest-press.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "0586",
@@ -9982,9 +10036,15 @@
       "Partial range of motion"
     ],
     "breathing": "Exhale as you crunch down, inhale as you return up.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/machine-ab-crunch.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/machine-ab-crunch.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "1451",
@@ -10078,9 +10138,15 @@
       "Turning the feet excessively to cheat the movement."
     ],
     "breathing": "Exhale as you press your knees outward, and inhale as you return to the starting position.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/cable-hip-abduction.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/cable-hip-abduction.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Workout Free Videos (CC0)",
+    "sourceLicense": "CC0-1.0"
   },
   {
     "id": "0598",
@@ -10127,9 +10193,15 @@
       "Turning the feet and knees excessively to force the movement."
     ],
     "breathing": "Exhale as you press your legs together, and inhale as you return to the starting position.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/hip-adduction-machine.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/hip-adduction-machine.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Workout Free Videos (CC0)",
+    "sourceLicense": "CC0-1.0"
   },
   {
     "id": "0599",
@@ -10516,9 +10588,15 @@
       "Upper arms swing back and forth during the rep."
     ],
     "breathing": "Inhale as you bend your elbows to lower the handles, and exhale as you straighten your arms to press them away.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/machine-tricep-extension.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/machine-tricep-extension.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "drv-lying-hip-lift-on-stability-ball",
@@ -11449,9 +11527,15 @@
       "Incomplete range of motion"
     ],
     "breathing": "Inhale as you lower, exhale as you push up.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/push-up.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/push-up.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "0668",
@@ -12485,9 +12569,15 @@
       "Pressing weights out in front"
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/dumbbell-shoulder-press.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/dumbbell-shoulder-press.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Wikimedia Commons / CDC",
+    "sourceLicense": "Public Domain"
   },
   {
     "id": "0690",
@@ -14865,9 +14955,15 @@
       "Holding breath"
     ],
     "breathing": "Exhale as you crunch and extend, inhale as you return.",
-    "videos": {},
-    "thumbnails": {},
-    "matchType": "NO_MATCH"
+    "videos": {
+      "neutral": "/videos/exercises/weighted-crunch.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/weighted-crunch.jpg"
+    },
+    "matchType": "NO_MATCH",
+    "source": "Workout Free Videos (CC0)",
+    "sourceLicense": "CC0-1.0"
   },
   {
     "id": "0846",
@@ -15125,5 +15221,51 @@
       "neutral": "/images/exercises/dumbbell-bench-press.jpg"
     },
     "matchType": "EXACT_MATCH"
+  },
+  {
+    "id": "wkv-farmers-walk",
+    "name": "Farmers Walk",
+    "aliases": [
+      "Farmer Walk",
+      "Kettlebell Farmer Walks"
+    ],
+    "bodyPart": "full body",
+    "target": "forearms",
+    "secondaryMuscles": [
+      "traps",
+      "core",
+      "quads",
+      "glutes"
+    ],
+    "equipment": "kettlebell",
+    "muscleGroup": "full_body",
+    "difficulty": "beginner",
+    "compound": true,
+    "unilateral": false,
+    "shortDescription": "Loaded carry walking upright with heavy weights held at your sides.",
+    "instructions": "Stand tall holding a kettlebell or dumbbell at your side, brace your core, and walk forward with controlled steps.",
+    "steps": [
+      "Lift the weight from the floor with a neutral spine.",
+      "Brace your core, pull your shoulders down and back, and walk forward steadily.",
+      "Keep your torso upright without leaning to one side."
+    ],
+    "formCues": [
+      "Keep shoulders packed down",
+      "Brace core throughout",
+      "Take short controlled steps"
+    ],
+    "commonMistakes": [
+      "Rounding the lower back",
+      "Shrugging shoulders up toward ears"
+    ],
+    "breathing": "Breathe steadily behind a braced core.",
+    "videos": {
+      "neutral": "/videos/exercises/farmers-walk.mp4"
+    },
+    "thumbnails": {
+      "neutral": "/images/exercises/farmers-walk.jpg"
+    },
+    "source": "Wikimedia Commons / Taco fleur",
+    "sourceLicense": "CC BY-SA 4.0"
   }
 ]

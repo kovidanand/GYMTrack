@@ -38,6 +38,8 @@ export interface ExerciseDbRecord {
     female?: string
     neutral?: string
   }
+  source?: string
+  sourceLicense?: string
 }
 
 const EXERCISE_DB: ExerciseDbRecord[] = rawDb as ExerciseDbRecord[]
@@ -79,7 +81,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'one-arm-dumbbell-row': 'Dumbbell Bent-Over Row',
   't-bar-row': 'Lever T-Bar Row',
   'face-pull': 'Cable Rear Delt Row (with rope)',
-  'dumbbell-shoulder-press': 'Dumbbell Arnold Press',
+  'dumbbell-shoulder-press': 'Seated Dumbbell Shoulder Press',
   'lateral-raise': 'Dumbbell Lateral Raise',
   'front-raise': 'Barbell Front Raise',
   'rear-delt-fly': 'Barbell Rear Delt Raise',
@@ -89,13 +91,13 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'romanian-deadlift': 'Barbell Straight Leg Deadlift',
   'lunges': 'Barbell Lunge',
   'walking-lunges': 'Barbell Lunge',
-  'leg-extension': 'Band Seated Leg Extension',
-  'leg-curl': 'Band Standing Leg Curl',
+  'leg-extension': 'Lever Leg Extension',
+  'leg-curl': 'Lever Seated Leg Curl',
   'calf-raise': 'Band Standing Calf Raise',
   'hip-thrust': 'Glute Bridge',
   'dumbbell-curl': 'Dumbbell Biceps Curl',
-  'preacher-curl': 'Barbell Drag Curl',
-  'incline-dumbbell-curl': 'Barbell Prone Incline Curl',
+  'preacher-curl': 'Dumbbell Seated Preacher Curl',
+  'incline-dumbbell-curl': 'Dumbbell Incline Biceps Curl',
   'tricep-pushdown': 'Cable Triceps Pushdown',
   'skull-crusher': 'Cable Lying Triceps Extension',
   'skull-crushers': 'Cable Lying Triceps Extension',
@@ -106,17 +108,18 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'plank': 'Front Plank',
   'front-plank': 'Front Plank',
   'hanging-leg-raise': 'Hanging Leg Hip Raise',
-  'leg-raise': 'Hanging Leg Hip Raise',
+  'leg-raise': 'Hanging Straight Leg Raise',
   'ab-wheel': 'Standing Wheel Rollout',
   'ab-wheel-rollout': 'Standing Wheel Rollout',
   'cable-crunch': 'Cable Kneeling Crunch',
-  'crunch': 'Band Standing Crunch',
+  'crunch': 'Floor Crunch',
   'russian-twist': 'Russian Twist on Stability Ball (Arms Straight)',
   'bulgarian-split-squat': 'Barbell Lunge',
 
   // Farmers walk, Floor press & approved movement alternatives
-  'farmers-walk': 'Dumbbell Shrug',
-  'farmer-walk': 'Dumbbell Shrug',
+  'farmers-walk': 'Farmers Walk',
+  'farmer-walk': 'Farmers Walk',
+  'back-extension': 'Lever Back Extension',
   'floor-press': 'Barbell Close Grip Bench Press',
   'close-grip-bench-press': 'Barbell Close Grip Bench Press',
   'step-up': 'Jump Step-Up',
@@ -251,8 +254,8 @@ export function resolveExerciseMedia(queryOrExercise: string | Exercise | null |
     femaleVideoUrl: femaleVideo,
     thumbnailUrl: defaultPoster,
     posterUrl: defaultPoster,
-    source: neutralVideo ? 'Workout Free Videos (CC0)' : 'Free Exercise DB',
-    sourceLicense: neutralVideo ? 'CC0-1.0' : 'MIT'
+    source: record.source || (neutralVideo ? 'Workout Free Videos (CC0)' : 'Free Exercise DB'),
+    sourceLicense: record.sourceLicense || (neutralVideo ? 'CC0-1.0' : 'MIT')
   }
 
   mediaCache.set(key, media)

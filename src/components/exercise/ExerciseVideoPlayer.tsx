@@ -44,6 +44,14 @@ export function ExerciseVideoPlayer({
   const videoRef = useRef<HTMLVideoElement>(null)
   const prevSrcRef = useRef<string | undefined>(undefined)
   const retryingRef = useRef(false)
+  const waitingTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+
+  const clearWaitingTimer = useCallback(() => {
+    if (waitingTimerRef.current) {
+      clearTimeout(waitingTimerRef.current)
+      waitingTimerRef.current = null
+    }
+  }, [])
 
   // Check for prefers-reduced-motion
   useEffect(() => {
@@ -63,12 +71,13 @@ export function ExerciseVideoPlayer({
     if (prevSrcRef.current !== currentVideoUrl) {
       prevSrcRef.current = currentVideoUrl
       retryingRef.current = false
+      clearWaitingTimer()
       setHasError(false)
       setIsLoaded(false)
       setIsBuffering(true)
       video.pause()
       video.src = currentVideoUrl
-      video.preload = 'metadata'
+      video.preload = 'auto'
       video.load()
       if (autoPlay && !prefersReducedMotion) {
         const p = video.play()
@@ -80,11 +89,12 @@ export function ExerciseVideoPlayer({
         }
       }
     }
-  }, [currentVideoUrl, autoPlay, prefersReducedMotion])
+  }, [currentVideoUrl, autoPlay, prefersReducedMotion, clearWaitingTimer])
 
   // Clean up media resources on unmount so video does not continue playing in background
   useEffect(() => {
     return () => {
+      clearWaitingTimer()
       const video = videoRef.current
       if (video) {
         video.pause()
@@ -92,7 +102,7 @@ export function ExerciseVideoPlayer({
         video.load()
       }
     }
-  }, [])
+  }, [clearWaitingTimer])
 
   const handleTogglePlay = useCallback(() => {
     const video = videoRef.current
@@ -195,24 +205,39 @@ export function ExerciseVideoPlayer({
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="auto"
         onLoadedData={() => {
           retryingRef.current = false
+          clearWaitingTimer()
           setIsLoaded(true)
           setIsBuffering(false)
         }}
         onCanPlay={() => {
           retryingRef.current = false
+          clearWaitingTimer()
           setIsBuffering(false)
         }}
         onWaiting={() => {
-          // Allow natural recovery without resetting currentTime or calling load()
-          if (!hasError) setIsBuffering(true)
+          // Debounce buffering indicator so normal loop seeks never flash a spinner
+          if (!hasError && !waitingTimerRef.current) {
+            waitingTimerRef.current = setTimeout(() => {
+              waitingTimerRef.current = null
+              setIsBuffering(true)
+            }, 300)
+          }
         }}
         onPlaying={() => {
           retryingRef.current = false
+          clearWaitingTimer()
           setIsBuffering(false)
           setIsPlaying(true)
+        }}
+        onEnded={(e) => {
+          const el = e.currentTarget
+          if (el.loop) {
+            el.currentTime = 0
+            el.play().catch(() => {})
+          }
         }}
         onError={(e) => {
           retryingRef.current = false
