@@ -15193,5 +15193,48 @@
       "male": "/images/exercises/dumbbell-bench-press.jpg"
     },
     "matchType": "EXACT_MATCH"
+  },
+  {
+    "id": "wkv-plate-pinch-carry",
+    "name": "Plate Pinch Carry",
+    "aliases": [
+      "Farmer's Walk",
+      "Farmers Walk",
+      "Farmer Walk"
+    ],
+    "bodyPart": "lower arms",
+    "target": "forearms",
+    "secondaryMuscles": [
+      "traps",
+      "core"
+    ],
+    "equipment": "weighted",
+    "muscleGroup": "full_body",
+    "difficulty": "beginner",
+    "compound": true,
+    "unilateral": false,
+    "shortDescription": "Loaded carry walking upright while holding weights at your sides.",
+    "instructions": "Stand tall holding weights at your sides, brace your core, pull shoulders down and back, and walk forward with controlled steps.",
+    "steps": [
+      "Grip the weights firmly at your sides and stand upright.",
+      "Brace your core and keep your shoulders packed down.",
+      "Walk forward with steady, controlled steps."
+    ],
+    "formCues": [
+      "Keep torso upright",
+      "Brace core",
+      "Avoid shrugging shoulders"
+    ],
+    "commonMistakes": [
+      "Leaning forward or to one side",
+      "Letting shoulders round forward"
+    ],
+    "breathing": "Breathe steadily behind a braced core.",
+    "videos": {
+      "male": "/videos/exercises/plate-pinch-carry.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/plate-pinch-carry.jpg"
+    }
   }
 ]

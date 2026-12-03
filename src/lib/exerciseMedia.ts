@@ -113,6 +113,8 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'bulgarian-split-squat': 'Barbell Lunge',
 
   // Approved movement alternatives
+  'farmers-walk': 'Plate Pinch Carry',
+  'farmer-walk': 'Plate Pinch Carry',
   'close-grip-bench-press': 'Barbell Close Grip Bench Press',
   'step-up': 'Jump Step-Up',
   'straight-arm-pulldown': 'Cable Straight Arm Pulldown',
