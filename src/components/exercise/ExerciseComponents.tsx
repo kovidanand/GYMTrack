@@ -49,20 +49,59 @@ export function ExerciseMedia({ exercise, variant = 'card', className }: Exercis
   const posterUrl = media?.posterUrl || media?.thumbnailUrl || getExerciseVisual(exercise.slug, exercise.image_url)
 
   const videoRef = useRef<HTMLVideoElement>(null)
+  const containerRef = useRef<HTMLDivElement>(null)
   const prevSrcRef = useRef<string | undefined>(undefined)
-  const [isHovered, setIsHovered] = useState(false)
+  const [isVisible, setIsVisible] = useState(variant === 'detail')
+  const [hasEnteredViewport, setHasEnteredViewport] = useState(variant === 'detail')
   const [videoLoaded, setVideoLoaded] = useState(false)
   const [isPlaying, setIsPlaying] = useState(false)
   const [videoError, setVideoError] = useState(false)
 
-  // Only load video when detail view is active or user explicitly hovers a card
-  // This prevents downloading/decoding all 60 library videos on initial page load
-  const shouldActivateVideo = variant === 'detail' || isHovered
+  // Detect viewport visibility automatically without requiring hover
+  useEffect(() => {
+    if (variant === 'detail') {
+      setIsVisible(true)
+      setHasEnteredViewport(true)
+      return
+    }
+    const el = containerRef.current
+    if (!el || !videoUrl) return
 
-  // Sync video source stably without destroying DOM element
+    let debounceTimer: ReturnType<typeof setTimeout> | null = null
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setHasEnteredViewport(true)
+          if (debounceTimer) clearTimeout(debounceTimer)
+          debounceTimer = setTimeout(() => {
+            setIsVisible(true)
+          }, 80)
+        } else {
+          if (debounceTimer) {
+            clearTimeout(debounceTimer)
+            debounceTimer = null
+          }
+          setIsVisible(false)
+        }
+      },
+      {
+        rootMargin: '50px 0px 50px 0px',
+        threshold: 0.15,
+      }
+    )
+
+    observer.observe(el)
+    return () => {
+      if (debounceTimer) clearTimeout(debounceTimer)
+      observer.disconnect()
+    }
+  }, [videoUrl, variant])
+
+  // Sync video source stably without destroying DOM element once visible
   useEffect(() => {
     const video = videoRef.current
-    if (!video || !videoUrl || !shouldActivateVideo) return
+    if (!video || !videoUrl || !hasEnteredViewport) return
 
     if (prevSrcRef.current !== videoUrl) {
       prevSrcRef.current = videoUrl
@@ -77,14 +116,14 @@ export function ExerciseMedia({ exercise, variant = 'card', className }: Exercis
       video.playsInline = true
       video.load()
     }
-  }, [videoUrl, shouldActivateVideo])
+  }, [videoUrl, hasEnteredViewport])
 
-  // Manage inline playback: play only when active (detail view or card hover)
-  const shouldPlay = shouldActivateVideo
+  // Manage inline autoplay: start when visible in viewport or detail view, pause when off-screen
+  const shouldPlay = variant === 'detail' || isVisible
 
   useEffect(() => {
     const video = videoRef.current
-    if (!video || !videoUrl || !shouldActivateVideo || videoError) return
+    if (!video || !videoUrl || !hasEnteredViewport || videoError) return
 
     if (shouldPlay) {
       video.muted = true
@@ -95,7 +134,7 @@ export function ExerciseMedia({ exercise, variant = 'card', className }: Exercis
         playPromise.then(() => {
           setIsPlaying(true)
         }).catch(() => {
-          // Handled gracefully: keep poster visible if browser autoplay blocks or source changed
+          // Handled gracefully: keep poster visible if browser autoplay blocks
           setIsPlaying(false)
         })
       }
@@ -103,7 +142,7 @@ export function ExerciseMedia({ exercise, variant = 'card', className }: Exercis
       video.pause()
       setIsPlaying(false)
     }
-  }, [shouldPlay, videoUrl, shouldActivateVideo, videoError])
+  }, [shouldPlay, videoUrl, hasEnteredViewport, videoError])
 
   // Resource cleanup on unmount
   useEffect(() => {
@@ -125,9 +164,8 @@ export function ExerciseMedia({ exercise, variant = 'card', className }: Exercis
 
   return (
     <div
+      ref={containerRef}
       className={containerClasses}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
     >
       {/* Fallback & Loading Poster Image: always rendered behind video to prevent black flash */}
       {posterUrl ? (
@@ -152,10 +190,11 @@ export function ExerciseMedia({ exercise, variant = 'card', className }: Exercis
       {videoUrl && (
         <video
           ref={videoRef}
+          autoPlay
           muted
           loop
           playsInline
-          preload={shouldActivateVideo ? 'auto' : 'none'}
+          preload={hasEnteredViewport ? 'auto' : 'none'}
           onLoadedData={() => {
             setVideoLoaded(true)
           }}

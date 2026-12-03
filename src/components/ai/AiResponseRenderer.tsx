@@ -240,6 +240,7 @@ function CompactAiExerciseCard({
             ref={videoRef}
             src={videoUrl}
             poster={rawMedia?.posterUrl || rawMedia?.thumbnailUrl}
+            autoPlay
             muted
             loop
             playsInline
