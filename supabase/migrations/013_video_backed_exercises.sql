@@ -3,11 +3,12 @@
 -- Preserves all 28 existing video-backed exercises and any exercises with user logs.
 -- =============================================================================
 
--- 1. Remove no-video exercises ONLY when they have no workout/log history
+-- 1. Remove no-video exercises ONLY when they have no workout, session history, or favorite references
 delete from public.exercises
 where slug in ('ab-wheel-rollout', 'arnold-press', 'bench-press', 'bicycle-crunch', 'bulgarian-split-squat', 'burpee', 'cable-chest-press', 'cable-crossover', 'cable-curl', 'cable-face-pull', 'cable-lateral-raise', 'chest-fly', 'decline-bench-press', 'dumbbell-curl', 'dumbbell-shoulder-press', 'face-pull', 'floor-press', 'front-raise', 'front-squat', 'hammer-curl', 'hanging-leg-raise', 'incline-dumbbell-fly', 'incline-dumbbell-press', 'kettlebell-swing', 'leg-extension', 'lunges', 'meadows-row', 'mountain-climbers', 'one-arm-dumbbell-row', 'overhead-cable-triceps-extension', 'overhead-tricep-extension', 'pallof-press', 'plank', 'push-up', 'rear-delt-fly', 'russian-twist', 'side-plank', 'tricep-pushdown', 'turkish-get-up')
   and not exists (select 1 from public.workout_exercises we where we.exercise_id = exercises.id)
-  and not exists (select 1 from public.exercise_logs el where el.exercise_id = exercises.id);
+  and not exists (select 1 from public.workout_session_sets wss where wss.exercise_id = exercises.id)
+  and not exists (select 1 from public.user_favorite_exercises ufe where ufe.exercise_id = exercises.id);
 
 -- 2. Upsert the 32 newly added CC0 video-backed exercises
 insert into public.exercises (
