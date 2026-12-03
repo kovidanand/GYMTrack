@@ -66,7 +66,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'incline-dumbbell-press': 'Dumbbell Incline Bench Press',
   'push-up': 'Push-Up',
   'chest-fly': 'Dumbbell Fly',
-  'cable-crossover': 'Cable Crossover Reverse Fly',
+  'cable-crossover': '',
   'cable-fly': 'Cable Standing Fly',
   'chest-press': 'Lever Lying Chest Press',
   'dips': 'Chest Dips',
@@ -112,10 +112,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'russian-twist': 'Russian Twist on Stability Ball (Arms Straight)',
   'bulgarian-split-squat': 'Barbell Lunge',
 
-  // Farmers walk, Floor press & approved movement alternatives
-  'farmers-walk': 'Dumbbell Shrug',
-  'farmer-walk': 'Dumbbell Shrug',
-  'floor-press': 'Barbell Close Grip Bench Press',
+  // Approved movement alternatives
   'close-grip-bench-press': 'Barbell Close Grip Bench Press',
   'step-up': 'Jump Step-Up',
   'straight-arm-pulldown': 'Cable Straight Arm Pulldown',
@@ -125,10 +122,9 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'kettlebell-swing': 'Kettlebell Deadlift',
   'burpee': 'Push-Up',
   'mountain-climbers': 'Front Plank',
-  'cable-curl': 'Barbell Drag Curl',
   'cable-chest-press': 'Lever Incline Hammer Chest Press',
   'meadows-row': 'Dumbbell Palm Rotational Bent Over Row',
-  'chest-supported-row': 'Dumbbell Hammer Grip Incline Bench Row',
+  'chest-supported-row': 'Lever T-Bar Row',
   'cable-lateral-raise': 'Cable Lateral Raise',
   'cable-face-pull': 'Cable Rear Delt Row (with rope)',
   'hack-squat': 'Sled Hack Squat',
@@ -171,7 +167,11 @@ export function findExerciseDbRecord(queryOrExercise: string | Exercise | null |
   }
 
   // Tier 1: Curated alias mapping by slug or normalized name
-  const explicitTarget = EXERCISE_ALIASES[querySlug] || EXERCISE_ALIASES[normalizeString(queryName)]
+  const explicitTarget = EXERCISE_ALIASES[querySlug] ?? EXERCISE_ALIASES[normalizeString(queryName)]
+  if (explicitTarget === '') {
+    detailsCache.set(cacheKey, null)
+    return null
+  }
   if (explicitTarget) {
     const targetNorm = normalizeString(explicitTarget)
     const match = EXERCISE_DB.find(d => normalizeString(d.name) === targetNorm)
