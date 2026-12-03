@@ -52,6 +52,7 @@ export const EXERCISE_ALIASES: Record<string, string> = {
   'overhead-press': 'Military Press',
   'bicep-curl': 'Barbell Drag Curl',
   'barbell-curl': 'Barbell Drag Curl',
+  'ez-bar-curl': 'EZ Bar Biceps Curl',
   'hammer-curl': 'Dumbbell Cross Body Hammer Curl',
   'leg-press': 'Close Feet Leg Press',
   'cable-row': 'Cable One-Arm Twisting Seated Row',

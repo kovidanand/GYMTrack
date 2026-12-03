@@ -5625,8 +5625,12 @@
       "Cutting the lowering phase short"
     ],
     "breathing": "Exhale as you curl the dumbbells up, and inhale as you lower them back down.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/incline-dumbbell-curl.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/incline-dumbbell-curl.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -6167,8 +6171,12 @@
       "Lowering too fast and bouncing at the bottom."
     ],
     "breathing": "Inhale as you lower the dumbbells to your chest and exhale as you press them back up.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/dumbbell-bench-press.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/dumbbell-bench-press.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -7770,8 +7778,12 @@
       "Partial reps"
     ],
     "breathing": "Exhale as you lift, inhale lowering the bar.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/standing-barbell-curl.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/standing-barbell-curl.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -8096,8 +8108,12 @@
       "Not breathing properly"
     ],
     "breathing": "Exhale as you crunch up, inhale as you lower down.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/sit-up.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/sit-up.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -9272,8 +9288,12 @@
       "Neck strain from pulling"
     ],
     "breathing": "Exhale during the crunch, inhale as you return.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/lying-floor-leg-raise.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/lying-floor-leg-raise.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -9316,8 +9336,12 @@
       "Not controlling the descent"
     ],
     "breathing": "Exhale during hip lift, inhale during the descent.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/lying-floor-leg-raise.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/lying-floor-leg-raise.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -9460,8 +9484,12 @@
       "Using too much weight"
     ],
     "breathing": "Exhale as you press up, inhale as you lower down.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/leg-press.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/leg-press.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -10346,8 +10374,12 @@
       "Using a short range and stopping before the heels fully lower."
     ],
     "breathing": "Inhale as you lower your heels, and exhale as you press up onto the balls of your feet.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/standing-machine-calf-raise.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/standing-machine-calf-raise.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -12831,8 +12863,12 @@
       "Shrugging shoulders"
     ],
     "breathing": "Exhale pulling up, inhale lowering down.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/wide-grip-pull-up.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/wide-grip-pull-up.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -14511,8 +14547,12 @@
       "Flaring elbows"
     ],
     "breathing": "Exhale as you crunch up, inhale as you lower down.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/weighted-crunch.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/weighted-crunch.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
@@ -15033,8 +15073,12 @@
       "Bending the wrists back instead of keeping them neutral"
     ],
     "breathing": "Exhale as you curl the weights up, and inhale as you lower them back down under control.",
-    "videos": {},
-    "thumbnails": {},
+    "videos": {
+      "male": "/videos/exercises/standing-barbell-curl.mp4"
+    },
+    "thumbnails": {
+      "male": "/images/exercises/standing-barbell-curl.jpg"
+    },
     "matchType": "NO_MATCH"
   },
   {
